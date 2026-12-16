@@ -55,7 +55,7 @@ cd Cinema-CX-Analytics
 # **2. Install dependencies**
 pip install -r requirements.txt
 
-# **3. (Optional) Regenerate dataset & run the dashboard**
+# **3. Regenerate dataset & run the dashboard**
 python generate_data.py
 streamlit run app.py
 
