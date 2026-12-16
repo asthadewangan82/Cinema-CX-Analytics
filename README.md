@@ -1,6 +1,6 @@
 # 🎬 Cinema House User Experience & AI Sentiment Analytics
 
-https://cinema-cx-analytics.streamlit.app (https://img.shields.io/badge/Live%20Dashboard-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://cinema-cx-analytics.streamlit.app)
+[![Live Streamlit App](https://img.shields.io/badge/Live%20Dashboard-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://cinema-cx-analytics.streamlit.app)
 [![Python](https://img.shields.io/badge/Python-3.13-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Plotly](https://img.shields.io/badge/Plotly-Interactive%20Charts-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)](https://plotly.com/)
 
@@ -43,3 +43,24 @@ Cinema-CX-Analytics/
 ├── cinema_cx_cleaned.csv    # Processed dataset (1,000 rows) with AI sentiment scores
 ├── requirements.txt         # Python dependencies for Streamlit Cloud deployment
 └── README.md                # Project documentation & analytical summary
+
+```
+
+##🚀** How to Run Locally**
+
+#** 1. Clone the repository**
+git clone [https://github.com/asthadewangan82/Cinema-CX-Analytics.git](https://github.com/asthadewangan82/Cinema-CX-Analytics.git)
+cd Cinema-CX-Analytics
+
+# **2. Install dependencies**
+pip install -r requirements.txt
+
+# **3. (Optional) Regenerate dataset & run the dashboard**
+python generate_data.py
+streamlit run app.py
+
+```
+##👩‍💻 Author**
+**Astha Dewangan**
+**link** - https://cinema-cx-analytics.streamlit.app
+
