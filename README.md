@@ -46,9 +46,9 @@ Cinema-CX-Analytics/
 
 ```
 
-##🚀** How to Run Locally**
+## **🚀 How to Run Locally**
 
-#** 1. Clone the repository**
+# ** 1. Clone the repository**
 git clone [https://github.com/asthadewangan82/Cinema-CX-Analytics.git](https://github.com/asthadewangan82/Cinema-CX-Analytics.git)
 cd Cinema-CX-Analytics
 
@@ -59,8 +59,7 @@ pip install -r requirements.txt
 python generate_data.py
 streamlit run app.py
 
-```
-##👩‍💻 Author**
-**Astha Dewangan**
-**link** - https://cinema-cx-analytics.streamlit.app
+## 👩‍💻 Author
+*Astha Dewangan*
 
+```
