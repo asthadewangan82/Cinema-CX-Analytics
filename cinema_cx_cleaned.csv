@@ -1,0 +1,1001 @@
+Review_ID,City,Theater_Chain,Format,Seat_Zone,Ticket_Price,Rating,User_Review,Primary_Issue,AI_Sentiment_Score,AI_Sentiment,Value_Score
+REV_0001,Bengaluru,PVR,2D,Recliner,477,5,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.05
+REV_0002,Mumbai,PVR,3D,Side Wing,330,2,"Side angle reduced the 3D depth significantly, disappointing.",Low Brightness / Glare,-0.4939,Negative,0.61
+REV_0003,Pune,PVR,2D,Back Row,292,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.37
+REV_0004,Bengaluru,PVR,3D,Front Row,289,3,"Too close to the screen, 3D effect was straining my eyes badly.",Viewing Angle & Eye Strain,-0.6597,Negative,1.04
+REV_0005,Mumbai,Cinepolis,IMAX 3D,Side Wing,513,2,"Side angle reduced the 3D depth significantly, disappointing.",Low Brightness / Glare,-0.4939,Negative,0.39
+REV_0006,Pune,PVR,2D,Side Wing,250,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.6
+REV_0007,Mumbai,INOX,2D,Side Wing,242,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.65
+REV_0008,Bengaluru,PVR,2D,Side Wing,249,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.61
+REV_0009,Delhi NCR,INOX,3D,Back Row,407,3,"Good overall experience, snacks were a bit overpriced though.",Pricing / Misc,0.4404,Positive,0.74
+REV_0010,Delhi NCR,PVR,3D,Middle Center,365,3,"Value for money 2D show, will definitely visit again.",Pricing / Misc,0.6249,Positive,0.82
+REV_0011,Bengaluru,INOX,3D,Side Wing,344,2,"Decent sound, but side seats are not worth the high 3D ticket price.",Low Brightness / Glare,-0.2498,Negative,0.58
+REV_0012,Bengaluru,Cinepolis,IMAX 3D,Recliner,999,5,Mind-blowing IMAX 3D visuals and crystal clear Dolby sound!,No Issue,0.4389,Positive,0.5
+REV_0013,Hyderabad,PVR,2D,Front Row,215,3,"Affordable ticket, okay for 2D, but still too close to screen.",Seat Comfort,0.1154,Positive,1.4
+REV_0014,Pune,INOX,2D,Front Row,216,2,"Front row is uncomfortable for the neck, though picture was clear.",Seat Comfort,0.0,Neutral,0.93
+REV_0015,Bengaluru,PVR,2D,Recliner,472,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,0.85
+REV_0016,Delhi NCR,PVR,3D,Side Wing,336,3,"Side angle reduced the 3D depth significantly, disappointing.",Low Brightness / Glare,-0.4939,Negative,0.89
+REV_0017,Hyderabad,INOX,3D,Side Wing,351,4,"Decent sound, but side seats are not worth the high 3D ticket price.",Low Brightness / Glare,-0.2498,Negative,1.14
+REV_0018,Mumbai,INOX,3D,Recliner,686,5,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,0.73
+REV_0019,Delhi NCR,Cinepolis,3D,Recliner,707,3,"Smooth booking, clean hall, and great audio-visual quality.",Pricing / Misc,0.7783,Positive,0.42
+REV_0020,Pune,Cinepolis,2D,Front Row,190,2,"Good audio, average comfort due to front row seating.",Seat Comfort,0.6597,Positive,1.05
+REV_0021,Mumbai,PVR,2D,Side Wing,234,5,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,2.14
+REV_0022,Delhi NCR,Cinepolis,2D,Side Wing,249,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.61
+REV_0023,Delhi NCR,PVR,2D,Back Row,269,3,"Smooth booking, clean hall, and great audio-visual quality.",Pricing / Misc,0.7783,Positive,1.12
+REV_0024,Delhi NCR,INOX,IMAX 3D,Back Row,602,4,Mind-blowing IMAX 3D visuals and crystal clear Dolby sound!,No Issue,0.4389,Positive,0.66
+REV_0025,Mumbai,Cinepolis,2D,Back Row,300,5,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.67
+REV_0026,Mumbai,Cinepolis,3D,Back Row,429,3,"Value for money 2D show, will definitely visit again.",Pricing / Misc,0.6249,Positive,0.7
+REV_0027,Hyderabad,PVR,2D,Front Row,196,3,"Front row is uncomfortable for the neck, though picture was clear.",Seat Comfort,0.0,Neutral,1.53
+REV_0028,Mumbai,Cinepolis,3D,Side Wing,357,2,"Decent sound, but side seats are not worth the high 3D ticket price.",Low Brightness / Glare,-0.2498,Negative,0.56
+REV_0029,Pune,INOX,2D,Side Wing,242,5,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,2.07
+REV_0030,Delhi NCR,PVR,3D,Back Row,406,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,0.99
+REV_0031,Bengaluru,PVR,2D,Back Row,262,5,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.91
+REV_0032,Mumbai,Cinepolis,3D,Back Row,425,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,0.94
+REV_0033,Hyderabad,INOX,3D,Middle Center,398,3,"Value for money 2D show, will definitely visit again.",Pricing / Misc,0.6249,Positive,0.75
+REV_0034,Pune,INOX,2D,Front Row,215,3,"Front row is uncomfortable for the neck, though picture was clear.",Seat Comfort,0.0,Neutral,1.4
+REV_0035,Bengaluru,Cinepolis,2D,Middle Center,264,5,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.89
+REV_0036,Delhi NCR,PVR,2D,Middle Center,248,5,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,2.02
+REV_0037,Mumbai,INOX,2D,Front Row,180,2,"Good audio, average comfort due to front row seating.",Seat Comfort,0.6597,Positive,1.11
+REV_0038,Delhi NCR,Cinepolis,2D,Recliner,478,5,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.05
+REV_0039,Pune,PVR,3D,Back Row,438,5,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.14
+REV_0040,Pune,Cinepolis,2D,Back Row,267,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.5
+REV_0041,Delhi NCR,PVR,IMAX 3D,Back Row,619,5,Mind-blowing IMAX 3D visuals and crystal clear Dolby sound!,No Issue,0.4389,Positive,0.81
+REV_0042,Pune,INOX,2D,Side Wing,236,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.69
+REV_0043,Bengaluru,INOX,IMAX 3D,Back Row,604,4,Middle center seat gave the best immersive 3D experience ever.,No Issue,0.6369,Positive,0.66
+REV_0044,Bengaluru,PVR,3D,Middle Center,396,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.01
+REV_0045,Bengaluru,Cinepolis,2D,Side Wing,236,5,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,2.12
+REV_0046,Pune,PVR,2D,Middle Center,238,5,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,2.1
+REV_0047,Pune,PVR,2D,Recliner,446,5,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.12
+REV_0048,Mumbai,Cinepolis,2D,Middle Center,278,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.44
+REV_0049,Delhi NCR,INOX,2D,Front Row,222,3,"Good audio, average comfort due to front row seating.",Seat Comfort,0.6597,Positive,1.35
+REV_0050,Delhi NCR,INOX,3D,Front Row,317,1,Sound was great but front seat completely ruined the 3D viewing angle.,Viewing Angle & Eye Strain,-0.4659,Negative,0.32
+REV_0051,Bengaluru,PVR,IMAX 3D,Side Wing,489,2,"Side angle reduced the 3D depth significantly, disappointing.",Low Brightness / Glare,-0.4939,Negative,0.41
+REV_0052,Delhi NCR,PVR,3D,Recliner,701,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,0.57
+REV_0053,Pune,PVR,3D,Back Row,398,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.01
+REV_0054,Bengaluru,PVR,3D,Middle Center,364,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.1
+REV_0055,Delhi NCR,PVR,3D,Middle Center,392,3,"Good overall experience, snacks were a bit overpriced though.",Pricing / Misc,0.4404,Positive,0.77
+REV_0056,Delhi NCR,Cinepolis,IMAX 3D,Side Wing,506,2,Screen brightness drops when sitting on the extreme side wing.,Low Brightness / Glare,0.3818,Positive,0.4
+REV_0057,Pune,PVR,2D,Middle Center,276,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.45
+REV_0058,Mumbai,INOX,2D,Middle Center,256,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.56
+REV_0059,Bengaluru,PVR,3D,Side Wing,364,3,3D glasses had annoying glare from the side exit lights.,Low Brightness / Glare,-0.4019,Negative,0.82
+REV_0060,Delhi NCR,INOX,2D,Recliner,456,3,"Value for money 2D show, will definitely visit again.",Pricing / Misc,0.6249,Positive,0.66
+REV_0061,Bengaluru,Cinepolis,2D,Front Row,221,3,"Good audio, average comfort due to front row seating.",Seat Comfort,0.6597,Positive,1.36
+REV_0062,Bengaluru,PVR,IMAX 3D,Side Wing,500,3,"Decent sound, but side seats are not worth the high 3D ticket price.",Low Brightness / Glare,-0.2498,Negative,0.6
+REV_0063,Bengaluru,PVR,IMAX 3D,Middle Center,542,5,Middle center seat gave the best immersive 3D experience ever.,No Issue,0.6369,Positive,0.92
+REV_0064,Pune,INOX,2D,Front Row,188,3,"Affordable ticket, okay for 2D, but still too close to screen.",Seat Comfort,0.1154,Positive,1.6
+REV_0065,Mumbai,INOX,IMAX 3D,Middle Center,559,5,Middle center seat gave the best immersive 3D experience ever.,No Issue,0.6369,Positive,0.89
+REV_0066,Bengaluru,INOX,2D,Back Row,290,5,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.72
+REV_0067,Bengaluru,Cinepolis,IMAX 3D,Back Row,619,5,Mind-blowing IMAX 3D visuals and crystal clear Dolby sound!,No Issue,0.4389,Positive,0.81
+REV_0068,Bengaluru,PVR,2D,Side Wing,215,5,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,2.33
+REV_0069,Hyderabad,INOX,3D,Front Row,297,1,Sound was great but front seat completely ruined the 3D viewing angle.,Viewing Angle & Eye Strain,-0.4659,Negative,0.34
+REV_0070,Bengaluru,PVR,3D,Front Row,308,1,Terrible neck pain from front row and 3D glasses felt blurry.,Viewing Angle & Eye Strain,-0.7783,Negative,0.32
+REV_0071,Hyderabad,INOX,3D,Middle Center,410,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,0.98
+REV_0072,Delhi NCR,INOX,2D,Back Row,299,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.34
+REV_0073,Mumbai,PVR,2D,Back Row,273,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.47
+REV_0074,Bengaluru,Cinepolis,IMAX 3D,Middle Center,577,5,Mind-blowing IMAX 3D visuals and crystal clear Dolby sound!,No Issue,0.4389,Positive,0.87
+REV_0075,Delhi NCR,PVR,2D,Middle Center,233,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.72
+REV_0076,Pune,Cinepolis,2D,Recliner,440,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,0.91
+REV_0077,Pune,PVR,IMAX 3D,Middle Center,541,5,Mind-blowing IMAX 3D visuals and crystal clear Dolby sound!,No Issue,0.4389,Positive,0.92
+REV_0078,Pune,PVR,3D,Middle Center,403,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,0.99
+REV_0079,Hyderabad,PVR,2D,Back Row,291,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.37
+REV_0080,Pune,Cinepolis,2D,Middle Center,232,3,"Smooth booking, clean hall, and great audio-visual quality.",Pricing / Misc,0.7783,Positive,1.29
+REV_0081,Hyderabad,Cinepolis,IMAX 3D,Recliner,1007,5,Worth every rupee! Recliner comfort with crisp 3D projection.,No Issue,0.5707,Positive,0.5
+REV_0082,Delhi NCR,PVR,2D,Front Row,222,3,"Good audio, average comfort due to front row seating.",Seat Comfort,0.6597,Positive,1.35
+REV_0083,Delhi NCR,PVR,2D,Recliner,446,5,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.12
+REV_0084,Mumbai,Cinepolis,IMAX 3D,Side Wing,516,2,"Decent sound, but side seats are not worth the high 3D ticket price.",Low Brightness / Glare,-0.2498,Negative,0.39
+REV_0085,Hyderabad,INOX,IMAX 3D,Side Wing,523,2,"Side angle reduced the 3D depth significantly, disappointing.",Low Brightness / Glare,-0.4939,Negative,0.38
+REV_0086,Bengaluru,INOX,3D,Recliner,703,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,0.57
+REV_0087,Bengaluru,Cinepolis,3D,Front Row,297,2,"Worst seat for a 3D movie, screen looked dark and distorted.",Viewing Angle & Eye Strain,-0.7783,Negative,0.67
+REV_0088,Mumbai,INOX,IMAX 3D,Front Row,424,2,"Too close to the screen, 3D effect was straining my eyes badly.",Viewing Angle & Eye Strain,-0.6597,Negative,0.47
+REV_0089,Delhi NCR,INOX,IMAX 3D,Back Row,595,5,"Best theater experience in town, zero blur and amazing depth.",No Issue,0.8402,Positive,0.84
+REV_0090,Pune,Cinepolis,3D,Middle Center,379,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.06
+REV_0091,Pune,INOX,IMAX 3D,Back Row,627,5,Mind-blowing IMAX 3D visuals and crystal clear Dolby sound!,No Issue,0.4389,Positive,0.8
+REV_0092,Mumbai,INOX,IMAX 3D,Middle Center,537,5,Mind-blowing IMAX 3D visuals and crystal clear Dolby sound!,No Issue,0.4389,Positive,0.93
+REV_0093,Pune,PVR,3D,Middle Center,377,5,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.33
+REV_0094,Pune,PVR,3D,Back Row,443,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,0.9
+REV_0095,Mumbai,Cinepolis,2D,Front Row,220,2,"Affordable ticket, okay for 2D, but still too close to screen.",Seat Comfort,0.1154,Positive,0.91
+REV_0096,Pune,INOX,2D,Middle Center,246,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.63
+REV_0097,Bengaluru,Cinepolis,2D,Middle Center,257,3,Comfortable back row seats and sharp screen brightness.,Pricing / Misc,0.7096,Positive,1.17
+REV_0098,Bengaluru,PVR,2D,Back Row,276,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.45
+REV_0099,Delhi NCR,PVR,2D,Middle Center,277,5,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.81
+REV_0100,Pune,Cinepolis,2D,Middle Center,257,3,"Smooth booking, clean hall, and great audio-visual quality.",Pricing / Misc,0.7783,Positive,1.17
+REV_0101,Bengaluru,PVR,2D,Middle Center,274,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.46
+REV_0102,Pune,PVR,3D,Back Row,421,5,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.19
+REV_0103,Hyderabad,PVR,3D,Side Wing,324,3,"Decent sound, but side seats are not worth the high 3D ticket price.",Low Brightness / Glare,-0.2498,Negative,0.93
+REV_0104,Delhi NCR,PVR,2D,Middle Center,252,3,"Good overall experience, snacks were a bit overpriced though.",Pricing / Misc,0.4404,Positive,1.19
+REV_0105,Mumbai,Cinepolis,2D,Recliner,436,5,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.15
+REV_0106,Pune,INOX,3D,Middle Center,399,3,"Good overall experience, snacks were a bit overpriced though.",Pricing / Misc,0.4404,Positive,0.75
+REV_0107,Mumbai,PVR,2D,Side Wing,216,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.85
+REV_0108,Bengaluru,PVR,3D,Middle Center,407,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,0.98
+REV_0109,Hyderabad,Cinepolis,IMAX 3D,Back Row,632,5,Middle center seat gave the best immersive 3D experience ever.,No Issue,0.6369,Positive,0.79
+REV_0110,Delhi NCR,PVR,3D,Middle Center,410,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,0.98
+REV_0111,Hyderabad,PVR,2D,Back Row,285,3,"Good overall experience, snacks were a bit overpriced though.",Pricing / Misc,0.4404,Positive,1.05
+REV_0112,Mumbai,INOX,2D,Front Row,202,2,"Affordable ticket, okay for 2D, but still too close to screen.",Seat Comfort,0.1154,Positive,0.99
+REV_0113,Mumbai,PVR,IMAX 3D,Back Row,586,5,Middle center seat gave the best immersive 3D experience ever.,No Issue,0.6369,Positive,0.85
+REV_0114,Hyderabad,INOX,2D,Middle Center,247,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.62
+REV_0115,Delhi NCR,INOX,2D,Middle Center,271,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.48
+REV_0116,Pune,INOX,3D,Middle Center,361,3,"Smooth booking, clean hall, and great audio-visual quality.",Pricing / Misc,0.7783,Positive,0.83
+REV_0117,Delhi NCR,PVR,2D,Middle Center,267,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.5
+REV_0118,Bengaluru,PVR,IMAX 3D,Middle Center,568,4,"Best theater experience in town, zero blur and amazing depth.",No Issue,0.8402,Positive,0.7
+REV_0119,Delhi NCR,Cinepolis,2D,Middle Center,280,3,Comfortable back row seats and sharp screen brightness.,Pricing / Misc,0.7096,Positive,1.07
+REV_0120,Hyderabad,Cinepolis,3D,Recliner,696,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,0.57
+REV_0121,Hyderabad,Cinepolis,2D,Middle Center,242,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.65
+REV_0122,Bengaluru,Cinepolis,3D,Recliner,691,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,0.58
+REV_0123,Pune,Cinepolis,IMAX 3D,Recliner,1013,4,Middle center seat gave the best immersive 3D experience ever.,No Issue,0.6369,Positive,0.39
+REV_0124,Delhi NCR,INOX,2D,Front Row,184,2,"Good audio, average comfort due to front row seating.",Seat Comfort,0.6597,Positive,1.09
+REV_0125,Delhi NCR,Cinepolis,2D,Middle Center,250,3,"Smooth booking, clean hall, and great audio-visual quality.",Pricing / Misc,0.7783,Positive,1.2
+REV_0126,Delhi NCR,Cinepolis,2D,Back Row,274,3,"Value for money 2D show, will definitely visit again.",Pricing / Misc,0.6249,Positive,1.09
+REV_0127,Delhi NCR,INOX,IMAX 3D,Side Wing,519,2,"Decent sound, but side seats are not worth the high 3D ticket price.",Low Brightness / Glare,-0.2498,Negative,0.39
+REV_0128,Pune,PVR,3D,Middle Center,372,5,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.34
+REV_0129,Hyderabad,Cinepolis,3D,Back Row,445,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,0.9
+REV_0130,Pune,Cinepolis,2D,Back Row,274,5,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.82
+REV_0131,Pune,PVR,IMAX 3D,Middle Center,549,5,Worth every rupee! Recliner comfort with crisp 3D projection.,No Issue,0.5707,Positive,0.91
+REV_0132,Mumbai,INOX,3D,Side Wing,372,4,"Decent sound, but side seats are not worth the high 3D ticket price.",Low Brightness / Glare,-0.2498,Negative,1.08
+REV_0133,Hyderabad,INOX,IMAX 3D,Middle Center,558,5,Middle center seat gave the best immersive 3D experience ever.,No Issue,0.6369,Positive,0.9
+REV_0134,Pune,INOX,3D,Front Row,334,3,"Too close to the screen, 3D effect was straining my eyes badly.",Viewing Angle & Eye Strain,-0.6597,Negative,0.9
+REV_0135,Bengaluru,INOX,3D,Back Row,430,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,0.93
+REV_0136,Bengaluru,PVR,IMAX 3D,Middle Center,573,4,Worth every rupee! Recliner comfort with crisp 3D projection.,No Issue,0.5707,Positive,0.7
+REV_0137,Mumbai,PVR,IMAX 3D,Front Row,429,1,Terrible neck pain from front row and 3D glasses felt blurry.,Viewing Angle & Eye Strain,-0.7783,Negative,0.23
+REV_0138,Bengaluru,PVR,IMAX 3D,Recliner,1000,5,Mind-blowing IMAX 3D visuals and crystal clear Dolby sound!,No Issue,0.4389,Positive,0.5
+REV_0139,Hyderabad,INOX,3D,Middle Center,400,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.0
+REV_0140,Hyderabad,INOX,2D,Middle Center,255,5,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.96
+REV_0141,Mumbai,Cinepolis,3D,Back Row,442,3,"Smooth booking, clean hall, and great audio-visual quality.",Pricing / Misc,0.7783,Positive,0.68
+REV_0142,Bengaluru,INOX,3D,Front Row,298,2,"Too close to the screen, 3D effect was straining my eyes badly.",Viewing Angle & Eye Strain,-0.6597,Negative,0.67
+REV_0143,Pune,INOX,2D,Back Row,258,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.55
+REV_0144,Bengaluru,INOX,2D,Front Row,188,3,"Affordable ticket, okay for 2D, but still too close to screen.",Seat Comfort,0.1154,Positive,1.6
+REV_0145,Pune,Cinepolis,3D,Front Row,322,1,"Worst seat for a 3D movie, screen looked dark and distorted.",Viewing Angle & Eye Strain,-0.7783,Negative,0.31
+REV_0146,Hyderabad,Cinepolis,3D,Front Row,330,2,Sound was great but front seat completely ruined the 3D viewing angle.,Viewing Angle & Eye Strain,-0.4659,Negative,0.61
+REV_0147,Pune,INOX,3D,Front Row,294,1,Sound was great but front seat completely ruined the 3D viewing angle.,Viewing Angle & Eye Strain,-0.4659,Negative,0.34
+REV_0148,Hyderabad,INOX,IMAX 3D,Middle Center,578,5,Middle center seat gave the best immersive 3D experience ever.,No Issue,0.6369,Positive,0.87
+REV_0149,Delhi NCR,Cinepolis,IMAX 3D,Recliner,1001,5,Middle center seat gave the best immersive 3D experience ever.,No Issue,0.6369,Positive,0.5
+REV_0150,Delhi NCR,INOX,3D,Middle Center,364,3,Comfortable back row seats and sharp screen brightness.,Pricing / Misc,0.7096,Positive,0.82
+REV_0151,Mumbai,INOX,3D,Middle Center,381,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.05
+REV_0152,Pune,PVR,IMAX 3D,Front Row,428,1,"Too close to the screen, 3D effect was straining my eyes badly.",Viewing Angle & Eye Strain,-0.6597,Negative,0.23
+REV_0153,Mumbai,INOX,2D,Middle Center,274,3,"Good overall experience, snacks were a bit overpriced though.",Pricing / Misc,0.4404,Positive,1.09
+REV_0154,Mumbai,PVR,2D,Front Row,206,3,"Affordable ticket, okay for 2D, but still too close to screen.",Seat Comfort,0.1154,Positive,1.46
+REV_0155,Delhi NCR,Cinepolis,3D,Middle Center,389,5,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.29
+REV_0156,Bengaluru,PVR,2D,Side Wing,231,5,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,2.16
+REV_0157,Pune,Cinepolis,2D,Recliner,431,3,"Value for money 2D show, will definitely visit again.",Pricing / Misc,0.6249,Positive,0.7
+REV_0158,Hyderabad,PVR,IMAX 3D,Front Row,442,3,"Worst seat for a 3D movie, screen looked dark and distorted.",Viewing Angle & Eye Strain,-0.7783,Negative,0.68
+REV_0159,Hyderabad,INOX,3D,Recliner,698,3,"Good overall experience, snacks were a bit overpriced though.",Pricing / Misc,0.4404,Positive,0.43
+REV_0160,Hyderabad,PVR,3D,Recliner,681,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,0.59
+REV_0161,Hyderabad,PVR,3D,Middle Center,384,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.04
+REV_0162,Hyderabad,Cinepolis,3D,Middle Center,370,5,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.35
+REV_0163,Mumbai,Cinepolis,2D,Side Wing,239,5,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,2.09
+REV_0164,Hyderabad,Cinepolis,IMAX 3D,Middle Center,566,5,Mind-blowing IMAX 3D visuals and crystal clear Dolby sound!,No Issue,0.4389,Positive,0.88
+REV_0165,Bengaluru,Cinepolis,2D,Side Wing,232,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.72
+REV_0166,Hyderabad,PVR,2D,Middle Center,233,3,Comfortable back row seats and sharp screen brightness.,Pricing / Misc,0.7096,Positive,1.29
+REV_0167,Hyderabad,INOX,IMAX 3D,Recliner,983,5,"Best theater experience in town, zero blur and amazing depth.",No Issue,0.8402,Positive,0.51
+REV_0168,Delhi NCR,INOX,3D,Side Wing,370,3,3D glasses had annoying glare from the side exit lights.,Low Brightness / Glare,-0.4019,Negative,0.81
+REV_0169,Delhi NCR,INOX,3D,Side Wing,338,4,"Side angle reduced the 3D depth significantly, disappointing.",Low Brightness / Glare,-0.4939,Negative,1.18
+REV_0170,Hyderabad,PVR,IMAX 3D,Recliner,1017,5,Mind-blowing IMAX 3D visuals and crystal clear Dolby sound!,No Issue,0.4389,Positive,0.49
+REV_0171,Delhi NCR,PVR,3D,Middle Center,401,5,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.25
+REV_0172,Bengaluru,PVR,IMAX 3D,Front Row,435,1,"Too close to the screen, 3D effect was straining my eyes badly.",Viewing Angle & Eye Strain,-0.6597,Negative,0.23
+REV_0173,Bengaluru,Cinepolis,2D,Back Row,264,5,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.89
+REV_0174,Mumbai,INOX,2D,Middle Center,272,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.47
+REV_0175,Pune,PVR,IMAX 3D,Back Row,614,5,Worth every rupee! Recliner comfort with crisp 3D projection.,No Issue,0.5707,Positive,0.81
+REV_0176,Delhi NCR,PVR,3D,Middle Center,398,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.01
+REV_0177,Mumbai,INOX,2D,Back Row,261,5,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.92
+REV_0178,Delhi NCR,Cinepolis,IMAX 3D,Recliner,1013,5,"Best theater experience in town, zero blur and amazing depth.",No Issue,0.8402,Positive,0.49
+REV_0179,Hyderabad,Cinepolis,3D,Recliner,676,5,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,0.74
+REV_0180,Pune,Cinepolis,2D,Middle Center,270,3,"Good overall experience, snacks were a bit overpriced though.",Pricing / Misc,0.4404,Positive,1.11
+REV_0181,Bengaluru,Cinepolis,IMAX 3D,Middle Center,579,4,Worth every rupee! Recliner comfort with crisp 3D projection.,No Issue,0.5707,Positive,0.69
+REV_0182,Pune,PVR,3D,Middle Center,410,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,0.98
+REV_0183,Delhi NCR,Cinepolis,2D,Middle Center,257,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.56
+REV_0184,Bengaluru,Cinepolis,3D,Middle Center,401,5,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.25
+REV_0185,Bengaluru,INOX,3D,Middle Center,391,5,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.28
+REV_0186,Hyderabad,INOX,2D,Front Row,220,2,"Affordable ticket, okay for 2D, but still too close to screen.",Seat Comfort,0.1154,Positive,0.91
+REV_0187,Mumbai,INOX,3D,Middle Center,371,5,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.35
+REV_0188,Pune,Cinepolis,2D,Front Row,229,2,"Affordable ticket, okay for 2D, but still too close to screen.",Seat Comfort,0.1154,Positive,0.87
+REV_0189,Hyderabad,INOX,2D,Middle Center,276,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.45
+REV_0190,Delhi NCR,PVR,2D,Recliner,435,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,0.92
+REV_0191,Hyderabad,PVR,3D,Back Row,446,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,0.9
+REV_0192,Pune,Cinepolis,3D,Back Row,440,5,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.14
+REV_0193,Delhi NCR,PVR,2D,Recliner,461,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,0.87
+REV_0194,Mumbai,INOX,2D,Middle Center,243,5,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,2.06
+REV_0195,Delhi NCR,INOX,3D,Side Wing,339,3,"Decent sound, but side seats are not worth the high 3D ticket price.",Low Brightness / Glare,-0.2498,Negative,0.88
+REV_0196,Pune,PVR,2D,Front Row,213,2,"Front row is uncomfortable for the neck, though picture was clear.",Seat Comfort,0.0,Neutral,0.94
+REV_0197,Bengaluru,PVR,2D,Side Wing,251,3,"Value for money 2D show, will definitely visit again.",Pricing / Misc,0.6249,Positive,1.2
+REV_0198,Hyderabad,Cinepolis,3D,Side Wing,370,2,Screen brightness drops when sitting on the extreme side wing.,Low Brightness / Glare,0.3818,Positive,0.54
+REV_0199,Hyderabad,Cinepolis,IMAX 3D,Middle Center,575,5,"Best theater experience in town, zero blur and amazing depth.",No Issue,0.8402,Positive,0.87
+REV_0200,Hyderabad,PVR,2D,Side Wing,210,3,Comfortable back row seats and sharp screen brightness.,Pricing / Misc,0.7096,Positive,1.43
+REV_0201,Mumbai,INOX,2D,Side Wing,249,3,"Good overall experience, snacks were a bit overpriced though.",Pricing / Misc,0.4404,Positive,1.2
+REV_0202,Delhi NCR,Cinepolis,2D,Front Row,217,2,"Affordable ticket, okay for 2D, but still too close to screen.",Seat Comfort,0.1154,Positive,0.92
+REV_0203,Hyderabad,Cinepolis,2D,Middle Center,263,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.52
+REV_0204,Hyderabad,Cinepolis,3D,Front Row,319,2,"Worst seat for a 3D movie, screen looked dark and distorted.",Viewing Angle & Eye Strain,-0.7783,Negative,0.63
+REV_0205,Delhi NCR,Cinepolis,3D,Front Row,313,3,"Worst seat for a 3D movie, screen looked dark and distorted.",Viewing Angle & Eye Strain,-0.7783,Negative,0.96
+REV_0206,Delhi NCR,INOX,IMAX 3D,Front Row,434,1,Terrible neck pain from front row and 3D glasses felt blurry.,Viewing Angle & Eye Strain,-0.7783,Negative,0.23
+REV_0207,Mumbai,INOX,IMAX 3D,Back Row,592,4,Middle center seat gave the best immersive 3D experience ever.,No Issue,0.6369,Positive,0.68
+REV_0208,Mumbai,PVR,2D,Middle Center,277,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.44
+REV_0209,Delhi NCR,Cinepolis,3D,Middle Center,397,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.01
+REV_0210,Bengaluru,PVR,3D,Front Row,302,1,"Too close to the screen, 3D effect was straining my eyes badly.",Viewing Angle & Eye Strain,-0.6597,Negative,0.33
+REV_0211,Delhi NCR,PVR,3D,Back Row,417,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,0.96
+REV_0212,Pune,PVR,3D,Front Row,301,1,Terrible neck pain from front row and 3D glasses felt blurry.,Viewing Angle & Eye Strain,-0.7783,Negative,0.33
+REV_0213,Bengaluru,Cinepolis,3D,Side Wing,340,2,Screen brightness drops when sitting on the extreme side wing.,Low Brightness / Glare,0.3818,Positive,0.59
+REV_0214,Hyderabad,PVR,2D,Front Row,180,2,"Good audio, average comfort due to front row seating.",Seat Comfort,0.6597,Positive,1.11
+REV_0215,Delhi NCR,INOX,2D,Side Wing,235,3,"Value for money 2D show, will definitely visit again.",Pricing / Misc,0.6249,Positive,1.28
+REV_0216,Delhi NCR,PVR,IMAX 3D,Middle Center,533,5,Worth every rupee! Recliner comfort with crisp 3D projection.,No Issue,0.5707,Positive,0.94
+REV_0217,Hyderabad,PVR,3D,Middle Center,364,3,"Value for money 2D show, will definitely visit again.",Pricing / Misc,0.6249,Positive,0.82
+REV_0218,Hyderabad,PVR,3D,Middle Center,396,5,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.26
+REV_0219,Mumbai,PVR,2D,Front Row,216,2,"Affordable ticket, okay for 2D, but still too close to screen.",Seat Comfort,0.1154,Positive,0.93
+REV_0220,Bengaluru,PVR,2D,Middle Center,237,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.69
+REV_0221,Pune,Cinepolis,2D,Recliner,480,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,0.83
+REV_0222,Pune,INOX,2D,Front Row,208,2,"Affordable ticket, okay for 2D, but still too close to screen.",Seat Comfort,0.1154,Positive,0.96
+REV_0223,Delhi NCR,Cinepolis,2D,Side Wing,232,3,Comfortable back row seats and sharp screen brightness.,Pricing / Misc,0.7096,Positive,1.29
+REV_0224,Pune,Cinepolis,2D,Side Wing,208,5,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,2.4
+REV_0225,Mumbai,Cinepolis,2D,Middle Center,243,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.65
+REV_0226,Bengaluru,PVR,IMAX 3D,Front Row,435,1,"Too close to the screen, 3D effect was straining my eyes badly.",Viewing Angle & Eye Strain,-0.6597,Negative,0.23
+REV_0227,Pune,PVR,IMAX 3D,Back Row,595,5,Mind-blowing IMAX 3D visuals and crystal clear Dolby sound!,No Issue,0.4389,Positive,0.84
+REV_0228,Hyderabad,INOX,2D,Side Wing,249,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.61
+REV_0229,Delhi NCR,PVR,IMAX 3D,Middle Center,544,5,Worth every rupee! Recliner comfort with crisp 3D projection.,No Issue,0.5707,Positive,0.92
+REV_0230,Delhi NCR,Cinepolis,2D,Back Row,284,3,"Smooth booking, clean hall, and great audio-visual quality.",Pricing / Misc,0.7783,Positive,1.06
+REV_0231,Mumbai,INOX,2D,Middle Center,280,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.43
+REV_0232,Hyderabad,PVR,2D,Front Row,214,3,"Front row is uncomfortable for the neck, though picture was clear.",Seat Comfort,0.0,Neutral,1.4
+REV_0233,Mumbai,INOX,2D,Middle Center,239,3,"Smooth booking, clean hall, and great audio-visual quality.",Pricing / Misc,0.7783,Positive,1.26
+REV_0234,Bengaluru,PVR,3D,Middle Center,410,3,Comfortable back row seats and sharp screen brightness.,Pricing / Misc,0.7096,Positive,0.73
+REV_0235,Pune,Cinepolis,2D,Front Row,216,2,"Affordable ticket, okay for 2D, but still too close to screen.",Seat Comfort,0.1154,Positive,0.93
+REV_0236,Hyderabad,PVR,IMAX 3D,Side Wing,504,3,"Decent sound, but side seats are not worth the high 3D ticket price.",Low Brightness / Glare,-0.2498,Negative,0.6
+REV_0237,Hyderabad,INOX,2D,Middle Center,262,5,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.91
+REV_0238,Hyderabad,PVR,3D,Middle Center,398,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.01
+REV_0239,Hyderabad,Cinepolis,2D,Recliner,450,5,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.11
+REV_0240,Bengaluru,PVR,IMAX 3D,Front Row,434,2,Terrible neck pain from front row and 3D glasses felt blurry.,Viewing Angle & Eye Strain,-0.7783,Negative,0.46
+REV_0241,Delhi NCR,Cinepolis,IMAX 3D,Side Wing,477,2,Screen brightness drops when sitting on the extreme side wing.,Low Brightness / Glare,0.3818,Positive,0.42
+REV_0242,Hyderabad,Cinepolis,3D,Middle Center,401,5,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.25
+REV_0243,Delhi NCR,PVR,2D,Back Row,292,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.37
+REV_0244,Hyderabad,PVR,2D,Side Wing,235,5,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,2.13
+REV_0245,Hyderabad,INOX,3D,Middle Center,380,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.05
+REV_0246,Mumbai,INOX,IMAX 3D,Middle Center,556,5,"Best theater experience in town, zero blur and amazing depth.",No Issue,0.8402,Positive,0.9
+REV_0247,Delhi NCR,Cinepolis,2D,Middle Center,255,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.57
+REV_0248,Hyderabad,PVR,2D,Back Row,275,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.45
+REV_0249,Delhi NCR,PVR,2D,Back Row,304,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.32
+REV_0250,Pune,PVR,3D,Recliner,706,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,0.57
+REV_0251,Hyderabad,PVR,2D,Recliner,442,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,0.9
+REV_0252,Pune,INOX,2D,Front Row,220,3,"Affordable ticket, okay for 2D, but still too close to screen.",Seat Comfort,0.1154,Positive,1.36
+REV_0253,Bengaluru,PVR,3D,Middle Center,377,5,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.33
+REV_0254,Delhi NCR,INOX,3D,Side Wing,366,2,3D glasses had annoying glare from the side exit lights.,Low Brightness / Glare,-0.4019,Negative,0.55
+REV_0255,Bengaluru,PVR,2D,Back Row,295,3,"Good overall experience, snacks were a bit overpriced though.",Pricing / Misc,0.4404,Positive,1.02
+REV_0256,Mumbai,INOX,3D,Back Row,433,5,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.15
+REV_0257,Pune,INOX,2D,Back Row,260,3,"Good overall experience, snacks were a bit overpriced though.",Pricing / Misc,0.4404,Positive,1.15
+REV_0258,Bengaluru,INOX,IMAX 3D,Front Row,427,1,"Too close to the screen, 3D effect was straining my eyes badly.",Viewing Angle & Eye Strain,-0.6597,Negative,0.23
+REV_0259,Hyderabad,Cinepolis,3D,Front Row,302,1,"Worst seat for a 3D movie, screen looked dark and distorted.",Viewing Angle & Eye Strain,-0.7783,Negative,0.33
+REV_0260,Hyderabad,INOX,3D,Back Row,428,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,0.93
+REV_0261,Hyderabad,Cinepolis,3D,Middle Center,369,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.08
+REV_0262,Mumbai,Cinepolis,2D,Side Wing,237,5,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,2.11
+REV_0263,Bengaluru,INOX,3D,Middle Center,409,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,0.98
+REV_0264,Delhi NCR,Cinepolis,IMAX 3D,Side Wing,492,3,"Side angle reduced the 3D depth significantly, disappointing.",Low Brightness / Glare,-0.4939,Negative,0.61
+REV_0265,Delhi NCR,Cinepolis,3D,Middle Center,379,3,"Value for money 2D show, will definitely visit again.",Pricing / Misc,0.6249,Positive,0.79
+REV_0266,Mumbai,INOX,IMAX 3D,Recliner,1004,5,"Best theater experience in town, zero blur and amazing depth.",No Issue,0.8402,Positive,0.5
+REV_0267,Delhi NCR,INOX,3D,Recliner,699,5,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,0.72
+REV_0268,Hyderabad,INOX,2D,Middle Center,242,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.65
+REV_0269,Pune,INOX,2D,Back Row,269,5,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.86
+REV_0270,Bengaluru,INOX,IMAX 3D,Middle Center,577,4,"Best theater experience in town, zero blur and amazing depth.",No Issue,0.8402,Positive,0.69
+REV_0271,Hyderabad,INOX,IMAX 3D,Back Row,627,4,Middle center seat gave the best immersive 3D experience ever.,No Issue,0.6369,Positive,0.64
+REV_0272,Hyderabad,PVR,IMAX 3D,Back Row,593,5,Worth every rupee! Recliner comfort with crisp 3D projection.,No Issue,0.5707,Positive,0.84
+REV_0273,Bengaluru,INOX,3D,Middle Center,366,3,"Value for money 2D show, will definitely visit again.",Pricing / Misc,0.6249,Positive,0.82
+REV_0274,Bengaluru,Cinepolis,2D,Back Row,264,3,"Value for money 2D show, will definitely visit again.",Pricing / Misc,0.6249,Positive,1.14
+REV_0275,Mumbai,PVR,2D,Middle Center,260,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.54
+REV_0276,Delhi NCR,Cinepolis,IMAX 3D,Side Wing,519,2,3D glasses had annoying glare from the side exit lights.,Low Brightness / Glare,-0.4019,Negative,0.39
+REV_0277,Bengaluru,INOX,3D,Middle Center,403,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,0.99
+REV_0278,Delhi NCR,Cinepolis,3D,Front Row,329,1,Sound was great but front seat completely ruined the 3D viewing angle.,Viewing Angle & Eye Strain,-0.4659,Negative,0.3
+REV_0279,Pune,PVR,3D,Middle Center,399,5,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.25
+REV_0280,Mumbai,Cinepolis,2D,Middle Center,273,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.47
+REV_0281,Mumbai,Cinepolis,2D,Middle Center,235,3,"Value for money 2D show, will definitely visit again.",Pricing / Misc,0.6249,Positive,1.28
+REV_0282,Bengaluru,Cinepolis,IMAX 3D,Front Row,465,1,Terrible neck pain from front row and 3D glasses felt blurry.,Viewing Angle & Eye Strain,-0.7783,Negative,0.22
+REV_0283,Hyderabad,PVR,2D,Recliner,474,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,0.84
+REV_0284,Bengaluru,PVR,3D,Front Row,304,2,Terrible neck pain from front row and 3D glasses felt blurry.,Viewing Angle & Eye Strain,-0.7783,Negative,0.66
+REV_0285,Delhi NCR,INOX,2D,Back Row,278,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.44
+REV_0286,Mumbai,PVR,2D,Front Row,213,2,"Affordable ticket, okay for 2D, but still too close to screen.",Seat Comfort,0.1154,Positive,0.94
+REV_0287,Pune,Cinepolis,3D,Front Row,334,2,"Too close to the screen, 3D effect was straining my eyes badly.",Viewing Angle & Eye Strain,-0.6597,Negative,0.6
+REV_0288,Mumbai,PVR,3D,Middle Center,365,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.1
+REV_0289,Pune,Cinepolis,2D,Middle Center,245,3,"Value for money 2D show, will definitely visit again.",Pricing / Misc,0.6249,Positive,1.22
+REV_0290,Pune,PVR,2D,Back Row,269,5,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.86
+REV_0291,Delhi NCR,INOX,2D,Side Wing,221,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.81
+REV_0292,Hyderabad,INOX,2D,Front Row,223,2,"Good audio, average comfort due to front row seating.",Seat Comfort,0.6597,Positive,0.9
+REV_0293,Mumbai,PVR,3D,Middle Center,388,3,Comfortable back row seats and sharp screen brightness.,Pricing / Misc,0.7096,Positive,0.77
+REV_0294,Pune,INOX,2D,Side Wing,245,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.63
+REV_0295,Delhi NCR,INOX,2D,Front Row,199,3,"Front row is uncomfortable for the neck, though picture was clear.",Seat Comfort,0.0,Neutral,1.51
+REV_0296,Hyderabad,INOX,2D,Middle Center,236,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.69
+REV_0297,Hyderabad,Cinepolis,2D,Side Wing,227,5,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,2.2
+REV_0298,Delhi NCR,PVR,IMAX 3D,Back Row,627,5,"Best theater experience in town, zero blur and amazing depth.",No Issue,0.8402,Positive,0.8
+REV_0299,Delhi NCR,PVR,3D,Side Wing,358,2,"Side angle reduced the 3D depth significantly, disappointing.",Low Brightness / Glare,-0.4939,Negative,0.56
+REV_0300,Pune,Cinepolis,IMAX 3D,Front Row,451,1,"Worst seat for a 3D movie, screen looked dark and distorted.",Viewing Angle & Eye Strain,-0.7783,Negative,0.22
+REV_0301,Mumbai,Cinepolis,2D,Front Row,202,2,"Front row is uncomfortable for the neck, though picture was clear.",Seat Comfort,0.0,Neutral,0.99
+REV_0302,Mumbai,Cinepolis,3D,Middle Center,376,5,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.33
+REV_0303,Bengaluru,Cinepolis,IMAX 3D,Side Wing,516,2,"Side angle reduced the 3D depth significantly, disappointing.",Low Brightness / Glare,-0.4939,Negative,0.39
+REV_0304,Delhi NCR,INOX,2D,Middle Center,232,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.72
+REV_0305,Mumbai,PVR,3D,Middle Center,378,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.06
+REV_0306,Hyderabad,PVR,2D,Side Wing,217,5,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,2.3
+REV_0307,Pune,INOX,3D,Front Row,317,3,"Worst seat for a 3D movie, screen looked dark and distorted.",Viewing Angle & Eye Strain,-0.7783,Negative,0.95
+REV_0308,Mumbai,INOX,3D,Back Row,428,5,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.17
+REV_0309,Delhi NCR,PVR,2D,Front Row,209,2,"Front row is uncomfortable for the neck, though picture was clear.",Seat Comfort,0.0,Neutral,0.96
+REV_0310,Mumbai,PVR,3D,Middle Center,403,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,0.99
+REV_0311,Pune,INOX,2D,Back Row,260,5,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.92
+REV_0312,Bengaluru,INOX,3D,Side Wing,356,2,"Side angle reduced the 3D depth significantly, disappointing.",Low Brightness / Glare,-0.4939,Negative,0.56
+REV_0313,Hyderabad,INOX,2D,Recliner,473,3,Comfortable back row seats and sharp screen brightness.,Pricing / Misc,0.7096,Positive,0.63
+REV_0314,Pune,INOX,3D,Side Wing,362,3,"Decent sound, but side seats are not worth the high 3D ticket price.",Low Brightness / Glare,-0.2498,Negative,0.83
+REV_0315,Bengaluru,Cinepolis,3D,Back Row,412,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,0.97
+REV_0316,Bengaluru,Cinepolis,2D,Front Row,215,3,"Affordable ticket, okay for 2D, but still too close to screen.",Seat Comfort,0.1154,Positive,1.4
+REV_0317,Pune,PVR,IMAX 3D,Middle Center,571,5,Mind-blowing IMAX 3D visuals and crystal clear Dolby sound!,No Issue,0.4389,Positive,0.88
+REV_0318,Hyderabad,Cinepolis,3D,Side Wing,341,4,3D glasses had annoying glare from the side exit lights.,Low Brightness / Glare,-0.4019,Negative,1.17
+REV_0319,Bengaluru,PVR,2D,Middle Center,232,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.72
+REV_0320,Delhi NCR,INOX,2D,Side Wing,212,5,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,2.36
+REV_0321,Mumbai,Cinepolis,2D,Middle Center,238,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.68
+REV_0322,Hyderabad,INOX,2D,Side Wing,247,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.62
+REV_0323,Pune,Cinepolis,3D,Side Wing,368,3,Screen brightness drops when sitting on the extreme side wing.,Low Brightness / Glare,0.3818,Positive,0.82
+REV_0324,Hyderabad,Cinepolis,3D,Middle Center,366,5,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.37
+REV_0325,Pune,INOX,3D,Side Wing,339,2,"Side angle reduced the 3D depth significantly, disappointing.",Low Brightness / Glare,-0.4939,Negative,0.59
+REV_0326,Delhi NCR,PVR,2D,Middle Center,258,3,"Value for money 2D show, will definitely visit again.",Pricing / Misc,0.6249,Positive,1.16
+REV_0327,Mumbai,INOX,3D,Middle Center,366,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.09
+REV_0328,Pune,Cinepolis,3D,Front Row,306,1,Terrible neck pain from front row and 3D glasses felt blurry.,Viewing Angle & Eye Strain,-0.7783,Negative,0.33
+REV_0329,Hyderabad,INOX,3D,Middle Center,372,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.08
+REV_0330,Hyderabad,PVR,2D,Side Wing,247,5,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,2.02
+REV_0331,Pune,PVR,3D,Middle Center,363,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.1
+REV_0332,Mumbai,PVR,3D,Middle Center,410,3,"Good overall experience, snacks were a bit overpriced though.",Pricing / Misc,0.4404,Positive,0.73
+REV_0333,Bengaluru,Cinepolis,IMAX 3D,Front Row,433,3,"Too close to the screen, 3D effect was straining my eyes badly.",Viewing Angle & Eye Strain,-0.6597,Negative,0.69
+REV_0334,Mumbai,INOX,2D,Side Wing,254,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.57
+REV_0335,Pune,PVR,IMAX 3D,Back Row,602,5,Middle center seat gave the best immersive 3D experience ever.,No Issue,0.6369,Positive,0.83
+REV_0336,Mumbai,Cinepolis,3D,Middle Center,376,5,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.33
+REV_0337,Bengaluru,Cinepolis,2D,Middle Center,231,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.73
+REV_0338,Bengaluru,INOX,IMAX 3D,Recliner,1020,4,Middle center seat gave the best immersive 3D experience ever.,No Issue,0.6369,Positive,0.39
+REV_0339,Pune,INOX,3D,Recliner,665,3,"Good overall experience, snacks were a bit overpriced though.",Pricing / Misc,0.4404,Positive,0.45
+REV_0340,Delhi NCR,PVR,3D,Recliner,672,3,"Value for money 2D show, will definitely visit again.",Pricing / Misc,0.6249,Positive,0.45
+REV_0341,Pune,PVR,3D,Side Wing,369,4,"Side angle reduced the 3D depth significantly, disappointing.",Low Brightness / Glare,-0.4939,Negative,1.08
+REV_0342,Hyderabad,INOX,IMAX 3D,Recliner,1019,5,Worth every rupee! Recliner comfort with crisp 3D projection.,No Issue,0.5707,Positive,0.49
+REV_0343,Pune,Cinepolis,IMAX 3D,Back Row,591,5,"Best theater experience in town, zero blur and amazing depth.",No Issue,0.8402,Positive,0.85
+REV_0344,Pune,PVR,IMAX 3D,Front Row,459,2,Terrible neck pain from front row and 3D glasses felt blurry.,Viewing Angle & Eye Strain,-0.7783,Negative,0.44
+REV_0345,Pune,INOX,2D,Front Row,209,2,"Good audio, average comfort due to front row seating.",Seat Comfort,0.6597,Positive,0.96
+REV_0346,Bengaluru,PVR,3D,Side Wing,352,3,3D glasses had annoying glare from the side exit lights.,Low Brightness / Glare,-0.4019,Negative,0.85
+REV_0347,Hyderabad,Cinepolis,2D,Side Wing,211,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.9
+REV_0348,Hyderabad,PVR,3D,Side Wing,327,3,"Decent sound, but side seats are not worth the high 3D ticket price.",Low Brightness / Glare,-0.2498,Negative,0.92
+REV_0349,Pune,PVR,IMAX 3D,Middle Center,534,4,Middle center seat gave the best immersive 3D experience ever.,No Issue,0.6369,Positive,0.75
+REV_0350,Delhi NCR,Cinepolis,2D,Back Row,295,3,Comfortable back row seats and sharp screen brightness.,Pricing / Misc,0.7096,Positive,1.02
+REV_0351,Hyderabad,Cinepolis,IMAX 3D,Middle Center,563,5,Worth every rupee! Recliner comfort with crisp 3D projection.,No Issue,0.5707,Positive,0.89
+REV_0352,Hyderabad,Cinepolis,3D,Recliner,702,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,0.57
+REV_0353,Bengaluru,Cinepolis,3D,Middle Center,367,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.09
+REV_0354,Hyderabad,INOX,3D,Back Row,412,5,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.21
+REV_0355,Delhi NCR,INOX,3D,Middle Center,385,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.04
+REV_0356,Bengaluru,INOX,3D,Side Wing,349,2,"Decent sound, but side seats are not worth the high 3D ticket price.",Low Brightness / Glare,-0.2498,Negative,0.57
+REV_0357,Delhi NCR,INOX,2D,Side Wing,214,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.87
+REV_0358,Bengaluru,PVR,2D,Front Row,185,2,"Front row is uncomfortable for the neck, though picture was clear.",Seat Comfort,0.0,Neutral,1.08
+REV_0359,Hyderabad,PVR,IMAX 3D,Middle Center,577,5,Worth every rupee! Recliner comfort with crisp 3D projection.,No Issue,0.5707,Positive,0.87
+REV_0360,Mumbai,Cinepolis,3D,Side Wing,325,4,"Decent sound, but side seats are not worth the high 3D ticket price.",Low Brightness / Glare,-0.2498,Negative,1.23
+REV_0361,Bengaluru,INOX,3D,Front Row,306,1,Sound was great but front seat completely ruined the 3D viewing angle.,Viewing Angle & Eye Strain,-0.4659,Negative,0.33
+REV_0362,Bengaluru,INOX,IMAX 3D,Recliner,1008,5,Worth every rupee! Recliner comfort with crisp 3D projection.,No Issue,0.5707,Positive,0.5
+REV_0363,Delhi NCR,PVR,3D,Side Wing,358,4,Screen brightness drops when sitting on the extreme side wing.,Low Brightness / Glare,0.3818,Positive,1.12
+REV_0364,Mumbai,Cinepolis,2D,Recliner,460,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,0.87
+REV_0365,Bengaluru,INOX,3D,Middle Center,395,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.01
+REV_0366,Bengaluru,INOX,2D,Side Wing,241,3,"Good overall experience, snacks were a bit overpriced though.",Pricing / Misc,0.4404,Positive,1.24
+REV_0367,Hyderabad,Cinepolis,3D,Middle Center,409,3,"Smooth booking, clean hall, and great audio-visual quality.",Pricing / Misc,0.7783,Positive,0.73
+REV_0368,Pune,Cinepolis,IMAX 3D,Back Row,629,5,Worth every rupee! Recliner comfort with crisp 3D projection.,No Issue,0.5707,Positive,0.79
+REV_0369,Bengaluru,PVR,IMAX 3D,Side Wing,492,2,"Decent sound, but side seats are not worth the high 3D ticket price.",Low Brightness / Glare,-0.2498,Negative,0.41
+REV_0370,Delhi NCR,INOX,3D,Middle Center,360,3,"Good overall experience, snacks were a bit overpriced though.",Pricing / Misc,0.4404,Positive,0.83
+REV_0371,Mumbai,Cinepolis,IMAX 3D,Side Wing,517,2,3D glasses had annoying glare from the side exit lights.,Low Brightness / Glare,-0.4019,Negative,0.39
+REV_0372,Bengaluru,PVR,3D,Middle Center,407,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,0.98
+REV_0373,Bengaluru,Cinepolis,2D,Back Row,288,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.39
+REV_0374,Hyderabad,INOX,2D,Back Row,284,5,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.76
+REV_0375,Mumbai,INOX,IMAX 3D,Back Row,604,5,Worth every rupee! Recliner comfort with crisp 3D projection.,No Issue,0.5707,Positive,0.83
+REV_0376,Pune,Cinepolis,3D,Front Row,289,1,Terrible neck pain from front row and 3D glasses felt blurry.,Viewing Angle & Eye Strain,-0.7783,Negative,0.35
+REV_0377,Mumbai,PVR,2D,Side Wing,253,5,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.98
+REV_0378,Bengaluru,INOX,3D,Front Row,312,1,Sound was great but front seat completely ruined the 3D viewing angle.,Viewing Angle & Eye Strain,-0.4659,Negative,0.32
+REV_0379,Hyderabad,Cinepolis,3D,Front Row,312,3,Sound was great but front seat completely ruined the 3D viewing angle.,Viewing Angle & Eye Strain,-0.4659,Negative,0.96
+REV_0380,Delhi NCR,PVR,3D,Middle Center,408,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,0.98
+REV_0381,Delhi NCR,INOX,IMAX 3D,Side Wing,482,3,"Decent sound, but side seats are not worth the high 3D ticket price.",Low Brightness / Glare,-0.2498,Negative,0.62
+REV_0382,Pune,INOX,3D,Side Wing,355,4,"Decent sound, but side seats are not worth the high 3D ticket price.",Low Brightness / Glare,-0.2498,Negative,1.13
+REV_0383,Bengaluru,PVR,3D,Middle Center,385,5,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.3
+REV_0384,Bengaluru,PVR,IMAX 3D,Back Row,604,5,Middle center seat gave the best immersive 3D experience ever.,No Issue,0.6369,Positive,0.83
+REV_0385,Mumbai,INOX,3D,Middle Center,378,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.06
+REV_0386,Bengaluru,PVR,3D,Side Wing,353,4,3D glasses had annoying glare from the side exit lights.,Low Brightness / Glare,-0.4019,Negative,1.13
+REV_0387,Mumbai,PVR,IMAX 3D,Front Row,444,2,"Too close to the screen, 3D effect was straining my eyes badly.",Viewing Angle & Eye Strain,-0.6597,Negative,0.45
+REV_0388,Pune,Cinepolis,2D,Side Wing,247,5,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,2.02
+REV_0389,Bengaluru,INOX,2D,Back Row,302,5,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.66
+REV_0390,Hyderabad,PVR,3D,Front Row,313,1,Terrible neck pain from front row and 3D glasses felt blurry.,Viewing Angle & Eye Strain,-0.7783,Negative,0.32
+REV_0391,Delhi NCR,Cinepolis,3D,Recliner,691,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,0.58
+REV_0392,Hyderabad,INOX,2D,Middle Center,237,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.69
+REV_0393,Bengaluru,INOX,3D,Front Row,294,2,Sound was great but front seat completely ruined the 3D viewing angle.,Viewing Angle & Eye Strain,-0.4659,Negative,0.68
+REV_0394,Delhi NCR,PVR,3D,Recliner,691,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,0.58
+REV_0395,Mumbai,INOX,3D,Recliner,701,3,"Value for money 2D show, will definitely visit again.",Pricing / Misc,0.6249,Positive,0.43
+REV_0396,Pune,PVR,IMAX 3D,Middle Center,555,4,Worth every rupee! Recliner comfort with crisp 3D projection.,No Issue,0.5707,Positive,0.72
+REV_0397,Delhi NCR,PVR,2D,Back Row,276,3,"Good overall experience, snacks were a bit overpriced though.",Pricing / Misc,0.4404,Positive,1.09
+REV_0398,Bengaluru,Cinepolis,3D,Side Wing,362,3,"Side angle reduced the 3D depth significantly, disappointing.",Low Brightness / Glare,-0.4939,Negative,0.83
+REV_0399,Pune,Cinepolis,2D,Back Row,267,5,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.87
+REV_0400,Delhi NCR,Cinepolis,IMAX 3D,Back Row,626,4,Middle center seat gave the best immersive 3D experience ever.,No Issue,0.6369,Positive,0.64
+REV_0401,Mumbai,PVR,3D,Front Row,293,1,"Worst seat for a 3D movie, screen looked dark and distorted.",Viewing Angle & Eye Strain,-0.7783,Negative,0.34
+REV_0402,Mumbai,PVR,2D,Middle Center,268,5,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.87
+REV_0403,Bengaluru,PVR,3D,Middle Center,409,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,0.98
+REV_0404,Hyderabad,Cinepolis,IMAX 3D,Middle Center,578,5,"Best theater experience in town, zero blur and amazing depth.",No Issue,0.8402,Positive,0.87
+REV_0405,Pune,Cinepolis,2D,Back Row,295,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.36
+REV_0406,Delhi NCR,PVR,2D,Front Row,208,3,"Front row is uncomfortable for the neck, though picture was clear.",Seat Comfort,0.0,Neutral,1.44
+REV_0407,Hyderabad,INOX,3D,Side Wing,362,4,"Decent sound, but side seats are not worth the high 3D ticket price.",Low Brightness / Glare,-0.2498,Negative,1.1
+REV_0408,Delhi NCR,Cinepolis,2D,Middle Center,233,5,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,2.15
+REV_0409,Pune,PVR,2D,Middle Center,249,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.61
+REV_0410,Hyderabad,PVR,2D,Recliner,433,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,0.92
+REV_0411,Delhi NCR,PVR,IMAX 3D,Side Wing,516,2,"Side angle reduced the 3D depth significantly, disappointing.",Low Brightness / Glare,-0.4939,Negative,0.39
+REV_0412,Pune,Cinepolis,2D,Middle Center,262,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.53
+REV_0413,Hyderabad,Cinepolis,IMAX 3D,Middle Center,565,5,Mind-blowing IMAX 3D visuals and crystal clear Dolby sound!,No Issue,0.4389,Positive,0.88
+REV_0414,Hyderabad,Cinepolis,2D,Back Row,296,5,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.69
+REV_0415,Delhi NCR,Cinepolis,3D,Back Row,428,5,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.17
+REV_0416,Bengaluru,INOX,3D,Front Row,290,1,"Worst seat for a 3D movie, screen looked dark and distorted.",Viewing Angle & Eye Strain,-0.7783,Negative,0.34
+REV_0417,Bengaluru,Cinepolis,IMAX 3D,Middle Center,571,5,Middle center seat gave the best immersive 3D experience ever.,No Issue,0.6369,Positive,0.88
+REV_0418,Bengaluru,PVR,3D,Front Row,329,1,Sound was great but front seat completely ruined the 3D viewing angle.,Viewing Angle & Eye Strain,-0.4659,Negative,0.3
+REV_0419,Hyderabad,Cinepolis,3D,Middle Center,393,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.02
+REV_0420,Delhi NCR,INOX,3D,Front Row,302,2,Sound was great but front seat completely ruined the 3D viewing angle.,Viewing Angle & Eye Strain,-0.4659,Negative,0.66
+REV_0421,Hyderabad,INOX,2D,Back Row,298,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.34
+REV_0422,Delhi NCR,PVR,3D,Front Row,305,1,Terrible neck pain from front row and 3D glasses felt blurry.,Viewing Angle & Eye Strain,-0.7783,Negative,0.33
+REV_0423,Pune,Cinepolis,2D,Middle Center,254,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.57
+REV_0424,Delhi NCR,Cinepolis,2D,Middle Center,272,5,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.84
+REV_0425,Delhi NCR,PVR,3D,Front Row,321,1,"Too close to the screen, 3D effect was straining my eyes badly.",Viewing Angle & Eye Strain,-0.6597,Negative,0.31
+REV_0426,Delhi NCR,INOX,2D,Side Wing,246,5,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,2.03
+REV_0427,Mumbai,Cinepolis,2D,Middle Center,275,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.45
+REV_0428,Delhi NCR,Cinepolis,3D,Middle Center,384,3,Comfortable back row seats and sharp screen brightness.,Pricing / Misc,0.7096,Positive,0.78
+REV_0429,Mumbai,Cinepolis,2D,Middle Center,274,3,"Smooth booking, clean hall, and great audio-visual quality.",Pricing / Misc,0.7783,Positive,1.09
+REV_0430,Hyderabad,Cinepolis,2D,Front Row,203,2,"Front row is uncomfortable for the neck, though picture was clear.",Seat Comfort,0.0,Neutral,0.99
+REV_0431,Delhi NCR,INOX,2D,Front Row,191,2,"Front row is uncomfortable for the neck, though picture was clear.",Seat Comfort,0.0,Neutral,1.05
+REV_0432,Delhi NCR,INOX,3D,Back Row,410,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,0.98
+REV_0433,Mumbai,PVR,2D,Front Row,184,3,"Affordable ticket, okay for 2D, but still too close to screen.",Seat Comfort,0.1154,Positive,1.63
+REV_0434,Bengaluru,Cinepolis,3D,Front Row,333,3,Terrible neck pain from front row and 3D glasses felt blurry.,Viewing Angle & Eye Strain,-0.7783,Negative,0.9
+REV_0435,Delhi NCR,Cinepolis,2D,Middle Center,238,5,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,2.1
+REV_0436,Mumbai,PVR,IMAX 3D,Back Row,596,5,Middle center seat gave the best immersive 3D experience ever.,No Issue,0.6369,Positive,0.84
+REV_0437,Hyderabad,PVR,2D,Back Row,281,3,Comfortable back row seats and sharp screen brightness.,Pricing / Misc,0.7096,Positive,1.07
+REV_0438,Mumbai,INOX,IMAX 3D,Middle Center,569,5,Worth every rupee! Recliner comfort with crisp 3D projection.,No Issue,0.5707,Positive,0.88
+REV_0439,Hyderabad,PVR,3D,Middle Center,394,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.02
+REV_0440,Delhi NCR,INOX,3D,Front Row,296,1,"Worst seat for a 3D movie, screen looked dark and distorted.",Viewing Angle & Eye Strain,-0.7783,Negative,0.34
+REV_0441,Pune,INOX,2D,Side Wing,234,5,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,2.14
+REV_0442,Hyderabad,Cinepolis,2D,Recliner,463,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,0.86
+REV_0443,Mumbai,PVR,2D,Back Row,293,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.37
+REV_0444,Delhi NCR,PVR,3D,Middle Center,401,5,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.25
+REV_0445,Delhi NCR,Cinepolis,2D,Recliner,436,5,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.15
+REV_0446,Delhi NCR,PVR,3D,Side Wing,370,3,Screen brightness drops when sitting on the extreme side wing.,Low Brightness / Glare,0.3818,Positive,0.81
+REV_0447,Delhi NCR,INOX,2D,Front Row,212,2,"Front row is uncomfortable for the neck, though picture was clear.",Seat Comfort,0.0,Neutral,0.94
+REV_0448,Hyderabad,PVR,3D,Back Row,412,5,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.21
+REV_0449,Delhi NCR,PVR,3D,Middle Center,386,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.04
+REV_0450,Hyderabad,Cinepolis,2D,Recliner,453,3,"Good overall experience, snacks were a bit overpriced though.",Pricing / Misc,0.4404,Positive,0.66
+REV_0451,Hyderabad,PVR,IMAX 3D,Middle Center,553,5,Middle center seat gave the best immersive 3D experience ever.,No Issue,0.6369,Positive,0.9
+REV_0452,Bengaluru,INOX,3D,Middle Center,366,5,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.37
+REV_0453,Mumbai,PVR,IMAX 3D,Middle Center,532,5,Worth every rupee! Recliner comfort with crisp 3D projection.,No Issue,0.5707,Positive,0.94
+REV_0454,Hyderabad,Cinepolis,3D,Recliner,672,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,0.6
+REV_0455,Hyderabad,Cinepolis,3D,Middle Center,360,5,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.39
+REV_0456,Bengaluru,INOX,2D,Back Row,268,5,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.87
+REV_0457,Pune,Cinepolis,2D,Side Wing,243,5,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,2.06
+REV_0458,Bengaluru,INOX,2D,Back Row,270,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.48
+REV_0459,Bengaluru,PVR,2D,Back Row,270,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.48
+REV_0460,Pune,INOX,3D,Middle Center,364,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.1
+REV_0461,Hyderabad,Cinepolis,2D,Middle Center,264,5,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.89
+REV_0462,Pune,Cinepolis,2D,Middle Center,245,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.63
+REV_0463,Delhi NCR,INOX,3D,Front Row,284,3,"Worst seat for a 3D movie, screen looked dark and distorted.",Viewing Angle & Eye Strain,-0.7783,Negative,1.06
+REV_0464,Mumbai,Cinepolis,3D,Side Wing,348,2,Screen brightness drops when sitting on the extreme side wing.,Low Brightness / Glare,0.3818,Positive,0.57
+REV_0465,Bengaluru,Cinepolis,2D,Middle Center,253,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.58
+REV_0466,Pune,Cinepolis,IMAX 3D,Middle Center,562,4,Mind-blowing IMAX 3D visuals and crystal clear Dolby sound!,No Issue,0.4389,Positive,0.71
+REV_0467,Hyderabad,INOX,3D,Back Row,400,3,"Value for money 2D show, will definitely visit again.",Pricing / Misc,0.6249,Positive,0.75
+REV_0468,Delhi NCR,INOX,2D,Front Row,227,3,"Front row is uncomfortable for the neck, though picture was clear.",Seat Comfort,0.0,Neutral,1.32
+REV_0469,Delhi NCR,PVR,3D,Middle Center,382,5,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.31
+REV_0470,Bengaluru,Cinepolis,IMAX 3D,Middle Center,577,5,Worth every rupee! Recliner comfort with crisp 3D projection.,No Issue,0.5707,Positive,0.87
+REV_0471,Mumbai,PVR,2D,Front Row,202,2,"Good audio, average comfort due to front row seating.",Seat Comfort,0.6597,Positive,0.99
+REV_0472,Delhi NCR,Cinepolis,2D,Middle Center,241,5,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,2.07
+REV_0473,Hyderabad,Cinepolis,2D,Front Row,191,2,"Front row is uncomfortable for the neck, though picture was clear.",Seat Comfort,0.0,Neutral,1.05
+REV_0474,Bengaluru,Cinepolis,IMAX 3D,Side Wing,524,3,3D glasses had annoying glare from the side exit lights.,Low Brightness / Glare,-0.4019,Negative,0.57
+REV_0475,Bengaluru,INOX,2D,Front Row,192,3,"Front row is uncomfortable for the neck, though picture was clear.",Seat Comfort,0.0,Neutral,1.56
+REV_0476,Mumbai,PVR,IMAX 3D,Front Row,440,3,"Worst seat for a 3D movie, screen looked dark and distorted.",Viewing Angle & Eye Strain,-0.7783,Negative,0.68
+REV_0477,Pune,INOX,3D,Back Row,432,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,0.93
+REV_0478,Delhi NCR,PVR,3D,Middle Center,408,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,0.98
+REV_0479,Delhi NCR,INOX,2D,Front Row,229,2,"Front row is uncomfortable for the neck, though picture was clear.",Seat Comfort,0.0,Neutral,0.87
+REV_0480,Delhi NCR,INOX,3D,Side Wing,329,3,"Decent sound, but side seats are not worth the high 3D ticket price.",Low Brightness / Glare,-0.2498,Negative,0.91
+REV_0481,Hyderabad,INOX,IMAX 3D,Front Row,467,2,Sound was great but front seat completely ruined the 3D viewing angle.,Viewing Angle & Eye Strain,-0.4659,Negative,0.43
+REV_0482,Hyderabad,INOX,2D,Back Row,266,3,"Value for money 2D show, will definitely visit again.",Pricing / Misc,0.6249,Positive,1.13
+REV_0483,Hyderabad,INOX,3D,Back Row,431,5,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.16
+REV_0484,Bengaluru,Cinepolis,3D,Middle Center,387,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.03
+REV_0485,Hyderabad,Cinepolis,IMAX 3D,Middle Center,541,4,Worth every rupee! Recliner comfort with crisp 3D projection.,No Issue,0.5707,Positive,0.74
+REV_0486,Delhi NCR,PVR,IMAX 3D,Middle Center,535,5,Worth every rupee! Recliner comfort with crisp 3D projection.,No Issue,0.5707,Positive,0.93
+REV_0487,Delhi NCR,INOX,2D,Middle Center,258,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.55
+REV_0488,Mumbai,Cinepolis,3D,Front Row,312,2,"Worst seat for a 3D movie, screen looked dark and distorted.",Viewing Angle & Eye Strain,-0.7783,Negative,0.64
+REV_0489,Hyderabad,PVR,IMAX 3D,Front Row,466,3,"Worst seat for a 3D movie, screen looked dark and distorted.",Viewing Angle & Eye Strain,-0.7783,Negative,0.64
+REV_0490,Pune,INOX,2D,Back Row,272,5,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.84
+REV_0491,Bengaluru,Cinepolis,3D,Back Row,438,5,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.14
+REV_0492,Delhi NCR,Cinepolis,2D,Side Wing,252,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.59
+REV_0493,Bengaluru,PVR,IMAX 3D,Back Row,623,5,"Best theater experience in town, zero blur and amazing depth.",No Issue,0.8402,Positive,0.8
+REV_0494,Bengaluru,PVR,2D,Back Row,259,3,"Good overall experience, snacks were a bit overpriced though.",Pricing / Misc,0.4404,Positive,1.16
+REV_0495,Delhi NCR,INOX,3D,Front Row,308,1,Terrible neck pain from front row and 3D glasses felt blurry.,Viewing Angle & Eye Strain,-0.7783,Negative,0.32
+REV_0496,Pune,PVR,2D,Middle Center,273,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.47
+REV_0497,Delhi NCR,INOX,2D,Middle Center,258,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.55
+REV_0498,Pune,PVR,2D,Side Wing,238,3,Comfortable back row seats and sharp screen brightness.,Pricing / Misc,0.7096,Positive,1.26
+REV_0499,Hyderabad,INOX,3D,Middle Center,401,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.0
+REV_0500,Mumbai,PVR,3D,Middle Center,361,5,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.39
+REV_0501,Hyderabad,Cinepolis,3D,Middle Center,384,3,"Smooth booking, clean hall, and great audio-visual quality.",Pricing / Misc,0.7783,Positive,0.78
+REV_0502,Delhi NCR,INOX,2D,Middle Center,275,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.45
+REV_0503,Mumbai,Cinepolis,3D,Middle Center,378,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.06
+REV_0504,Mumbai,PVR,3D,Back Row,406,5,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.23
+REV_0505,Hyderabad,PVR,IMAX 3D,Front Row,465,1,Sound was great but front seat completely ruined the 3D viewing angle.,Viewing Angle & Eye Strain,-0.4659,Negative,0.22
+REV_0506,Bengaluru,Cinepolis,2D,Middle Center,250,5,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,2.0
+REV_0507,Bengaluru,Cinepolis,2D,Recliner,464,3,Comfortable back row seats and sharp screen brightness.,Pricing / Misc,0.7096,Positive,0.65
+REV_0508,Delhi NCR,PVR,IMAX 3D,Middle Center,575,4,Middle center seat gave the best immersive 3D experience ever.,No Issue,0.6369,Positive,0.7
+REV_0509,Delhi NCR,Cinepolis,3D,Side Wing,336,2,"Side angle reduced the 3D depth significantly, disappointing.",Low Brightness / Glare,-0.4939,Negative,0.6
+REV_0510,Mumbai,PVR,2D,Back Row,270,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.48
+REV_0511,Bengaluru,INOX,2D,Middle Center,265,5,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.89
+REV_0512,Hyderabad,Cinepolis,2D,Middle Center,238,3,"Smooth booking, clean hall, and great audio-visual quality.",Pricing / Misc,0.7783,Positive,1.26
+REV_0513,Bengaluru,INOX,2D,Middle Center,255,3,"Value for money 2D show, will definitely visit again.",Pricing / Misc,0.6249,Positive,1.18
+REV_0514,Pune,INOX,3D,Back Row,447,3,"Value for money 2D show, will definitely visit again.",Pricing / Misc,0.6249,Positive,0.67
+REV_0515,Pune,PVR,3D,Side Wing,330,4,"Decent sound, but side seats are not worth the high 3D ticket price.",Low Brightness / Glare,-0.2498,Negative,1.21
+REV_0516,Bengaluru,INOX,3D,Back Row,427,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,0.94
+REV_0517,Mumbai,Cinepolis,2D,Middle Center,270,5,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.85
+REV_0518,Mumbai,INOX,3D,Back Row,430,5,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.16
+REV_0519,Bengaluru,Cinepolis,2D,Side Wing,214,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.87
+REV_0520,Mumbai,PVR,2D,Back Row,275,5,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.82
+REV_0521,Delhi NCR,Cinepolis,2D,Side Wing,223,5,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,2.24
+REV_0522,Delhi NCR,PVR,2D,Back Row,295,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.36
+REV_0523,Mumbai,Cinepolis,3D,Front Row,303,2,Terrible neck pain from front row and 3D glasses felt blurry.,Viewing Angle & Eye Strain,-0.7783,Negative,0.66
+REV_0524,Pune,Cinepolis,3D,Middle Center,370,3,"Good overall experience, snacks were a bit overpriced though.",Pricing / Misc,0.4404,Positive,0.81
+REV_0525,Mumbai,Cinepolis,3D,Back Row,437,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,0.92
+REV_0526,Pune,PVR,2D,Front Row,181,3,"Front row is uncomfortable for the neck, though picture was clear.",Seat Comfort,0.0,Neutral,1.66
+REV_0527,Bengaluru,Cinepolis,3D,Middle Center,409,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,0.98
+REV_0528,Mumbai,Cinepolis,2D,Middle Center,256,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.56
+REV_0529,Hyderabad,Cinepolis,IMAX 3D,Front Row,454,2,"Worst seat for a 3D movie, screen looked dark and distorted.",Viewing Angle & Eye Strain,-0.7783,Negative,0.44
+REV_0530,Delhi NCR,INOX,2D,Middle Center,245,5,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,2.04
+REV_0531,Delhi NCR,INOX,3D,Recliner,668,3,"Smooth booking, clean hall, and great audio-visual quality.",Pricing / Misc,0.7783,Positive,0.45
+REV_0532,Mumbai,INOX,2D,Back Row,281,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.42
+REV_0533,Hyderabad,PVR,2D,Front Row,201,2,"Good audio, average comfort due to front row seating.",Seat Comfort,0.6597,Positive,1.0
+REV_0534,Mumbai,INOX,IMAX 3D,Side Wing,520,2,"Decent sound, but side seats are not worth the high 3D ticket price.",Low Brightness / Glare,-0.2498,Negative,0.38
+REV_0535,Delhi NCR,INOX,2D,Middle Center,238,3,Comfortable back row seats and sharp screen brightness.,Pricing / Misc,0.7096,Positive,1.26
+REV_0536,Pune,Cinepolis,3D,Front Row,290,2,"Worst seat for a 3D movie, screen looked dark and distorted.",Viewing Angle & Eye Strain,-0.7783,Negative,0.69
+REV_0537,Mumbai,INOX,2D,Middle Center,237,5,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,2.11
+REV_0538,Hyderabad,PVR,3D,Middle Center,369,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.08
+REV_0539,Bengaluru,INOX,2D,Middle Center,254,5,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.97
+REV_0540,Mumbai,PVR,3D,Middle Center,380,5,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.32
+REV_0541,Mumbai,PVR,3D,Front Row,315,2,Sound was great but front seat completely ruined the 3D viewing angle.,Viewing Angle & Eye Strain,-0.4659,Negative,0.63
+REV_0542,Hyderabad,INOX,IMAX 3D,Side Wing,506,3,"Side angle reduced the 3D depth significantly, disappointing.",Low Brightness / Glare,-0.4939,Negative,0.59
+REV_0543,Bengaluru,INOX,2D,Middle Center,262,3,"Value for money 2D show, will definitely visit again.",Pricing / Misc,0.6249,Positive,1.15
+REV_0544,Mumbai,PVR,3D,Back Row,435,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,0.92
+REV_0545,Bengaluru,PVR,3D,Back Row,416,5,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.2
+REV_0546,Pune,Cinepolis,2D,Middle Center,273,3,"Value for money 2D show, will definitely visit again.",Pricing / Misc,0.6249,Positive,1.1
+REV_0547,Delhi NCR,Cinepolis,IMAX 3D,Recliner,970,5,Mind-blowing IMAX 3D visuals and crystal clear Dolby sound!,No Issue,0.4389,Positive,0.52
+REV_0548,Hyderabad,PVR,IMAX 3D,Middle Center,546,5,Worth every rupee! Recliner comfort with crisp 3D projection.,No Issue,0.5707,Positive,0.92
+REV_0549,Hyderabad,INOX,2D,Back Row,257,3,"Value for money 2D show, will definitely visit again.",Pricing / Misc,0.6249,Positive,1.17
+REV_0550,Bengaluru,Cinepolis,IMAX 3D,Back Row,620,5,Middle center seat gave the best immersive 3D experience ever.,No Issue,0.6369,Positive,0.81
+REV_0551,Delhi NCR,Cinepolis,2D,Side Wing,223,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.79
+REV_0552,Hyderabad,Cinepolis,2D,Front Row,208,3,"Good audio, average comfort due to front row seating.",Seat Comfort,0.6597,Positive,1.44
+REV_0553,Delhi NCR,Cinepolis,3D,Side Wing,365,2,"Side angle reduced the 3D depth significantly, disappointing.",Low Brightness / Glare,-0.4939,Negative,0.55
+REV_0554,Mumbai,PVR,2D,Middle Center,255,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.57
+REV_0555,Delhi NCR,Cinepolis,IMAX 3D,Middle Center,553,5,Middle center seat gave the best immersive 3D experience ever.,No Issue,0.6369,Positive,0.9
+REV_0556,Mumbai,Cinepolis,IMAX 3D,Side Wing,507,4,3D glasses had annoying glare from the side exit lights.,Low Brightness / Glare,-0.4019,Negative,0.79
+REV_0557,Pune,PVR,2D,Back Row,257,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.56
+REV_0558,Mumbai,Cinepolis,IMAX 3D,Back Row,606,5,"Best theater experience in town, zero blur and amazing depth.",No Issue,0.8402,Positive,0.83
+REV_0559,Pune,INOX,3D,Side Wing,331,2,Screen brightness drops when sitting on the extreme side wing.,Low Brightness / Glare,0.3818,Positive,0.6
+REV_0560,Delhi NCR,Cinepolis,2D,Side Wing,225,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.78
+REV_0561,Hyderabad,Cinepolis,2D,Recliner,477,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,0.84
+REV_0562,Pune,INOX,IMAX 3D,Front Row,452,3,Sound was great but front seat completely ruined the 3D viewing angle.,Viewing Angle & Eye Strain,-0.4659,Negative,0.66
+REV_0563,Pune,INOX,IMAX 3D,Middle Center,560,5,Mind-blowing IMAX 3D visuals and crystal clear Dolby sound!,No Issue,0.4389,Positive,0.89
+REV_0564,Delhi NCR,INOX,3D,Side Wing,365,3,"Side angle reduced the 3D depth significantly, disappointing.",Low Brightness / Glare,-0.4939,Negative,0.82
+REV_0565,Hyderabad,Cinepolis,2D,Front Row,199,2,"Good audio, average comfort due to front row seating.",Seat Comfort,0.6597,Positive,1.01
+REV_0566,Bengaluru,Cinepolis,2D,Front Row,210,2,"Affordable ticket, okay for 2D, but still too close to screen.",Seat Comfort,0.1154,Positive,0.95
+REV_0567,Pune,Cinepolis,IMAX 3D,Middle Center,544,5,Mind-blowing IMAX 3D visuals and crystal clear Dolby sound!,No Issue,0.4389,Positive,0.92
+REV_0568,Pune,INOX,2D,Side Wing,215,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.86
+REV_0569,Mumbai,Cinepolis,2D,Front Row,195,3,"Front row is uncomfortable for the neck, though picture was clear.",Seat Comfort,0.0,Neutral,1.54
+REV_0570,Pune,Cinepolis,2D,Middle Center,237,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.69
+REV_0571,Bengaluru,INOX,2D,Front Row,200,3,"Affordable ticket, okay for 2D, but still too close to screen.",Seat Comfort,0.1154,Positive,1.5
+REV_0572,Mumbai,INOX,3D,Front Row,328,3,"Too close to the screen, 3D effect was straining my eyes badly.",Viewing Angle & Eye Strain,-0.6597,Negative,0.91
+REV_0573,Hyderabad,Cinepolis,2D,Middle Center,279,5,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.79
+REV_0574,Bengaluru,Cinepolis,2D,Front Row,188,2,"Good audio, average comfort due to front row seating.",Seat Comfort,0.6597,Positive,1.06
+REV_0575,Mumbai,Cinepolis,2D,Front Row,200,3,"Good audio, average comfort due to front row seating.",Seat Comfort,0.6597,Positive,1.5
+REV_0576,Hyderabad,Cinepolis,2D,Middle Center,254,5,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.97
+REV_0577,Mumbai,INOX,IMAX 3D,Middle Center,564,5,Worth every rupee! Recliner comfort with crisp 3D projection.,No Issue,0.5707,Positive,0.89
+REV_0578,Pune,INOX,3D,Middle Center,403,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,0.99
+REV_0579,Pune,INOX,2D,Back Row,267,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.5
+REV_0580,Delhi NCR,Cinepolis,2D,Middle Center,249,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.61
+REV_0581,Delhi NCR,INOX,IMAX 3D,Back Row,630,5,Middle center seat gave the best immersive 3D experience ever.,No Issue,0.6369,Positive,0.79
+REV_0582,Hyderabad,INOX,2D,Middle Center,260,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.54
+REV_0583,Pune,Cinepolis,2D,Side Wing,222,5,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,2.25
+REV_0584,Bengaluru,Cinepolis,2D,Middle Center,273,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.47
+REV_0585,Hyderabad,INOX,2D,Side Wing,254,5,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.97
+REV_0586,Delhi NCR,PVR,IMAX 3D,Recliner,988,5,Mind-blowing IMAX 3D visuals and crystal clear Dolby sound!,No Issue,0.4389,Positive,0.51
+REV_0587,Delhi NCR,INOX,2D,Middle Center,271,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.48
+REV_0588,Hyderabad,PVR,IMAX 3D,Front Row,432,1,"Worst seat for a 3D movie, screen looked dark and distorted.",Viewing Angle & Eye Strain,-0.7783,Negative,0.23
+REV_0589,Pune,Cinepolis,2D,Side Wing,222,5,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,2.25
+REV_0590,Bengaluru,Cinepolis,3D,Middle Center,407,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,0.98
+REV_0591,Mumbai,PVR,3D,Back Row,440,5,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.14
+REV_0592,Mumbai,PVR,IMAX 3D,Back Row,591,5,"Best theater experience in town, zero blur and amazing depth.",No Issue,0.8402,Positive,0.85
+REV_0593,Delhi NCR,Cinepolis,3D,Middle Center,390,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.03
+REV_0594,Mumbai,PVR,IMAX 3D,Front Row,455,3,"Too close to the screen, 3D effect was straining my eyes badly.",Viewing Angle & Eye Strain,-0.6597,Negative,0.66
+REV_0595,Hyderabad,Cinepolis,3D,Middle Center,390,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.03
+REV_0596,Mumbai,INOX,IMAX 3D,Middle Center,550,5,Worth every rupee! Recliner comfort with crisp 3D projection.,No Issue,0.5707,Positive,0.91
+REV_0597,Bengaluru,PVR,2D,Middle Center,271,3,"Good overall experience, snacks were a bit overpriced though.",Pricing / Misc,0.4404,Positive,1.11
+REV_0598,Pune,Cinepolis,3D,Middle Center,406,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,0.99
+REV_0599,Mumbai,INOX,2D,Front Row,191,3,"Front row is uncomfortable for the neck, though picture was clear.",Seat Comfort,0.0,Neutral,1.57
+REV_0600,Hyderabad,INOX,2D,Front Row,191,2,"Good audio, average comfort due to front row seating.",Seat Comfort,0.6597,Positive,1.05
+REV_0601,Delhi NCR,PVR,IMAX 3D,Back Row,585,5,Worth every rupee! Recliner comfort with crisp 3D projection.,No Issue,0.5707,Positive,0.85
+REV_0602,Pune,Cinepolis,2D,Side Wing,211,5,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,2.37
+REV_0603,Delhi NCR,INOX,3D,Side Wing,363,2,3D glasses had annoying glare from the side exit lights.,Low Brightness / Glare,-0.4019,Negative,0.55
+REV_0604,Mumbai,Cinepolis,2D,Middle Center,259,5,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.93
+REV_0605,Mumbai,PVR,2D,Front Row,201,2,"Front row is uncomfortable for the neck, though picture was clear.",Seat Comfort,0.0,Neutral,1.0
+REV_0606,Hyderabad,Cinepolis,IMAX 3D,Side Wing,491,3,Screen brightness drops when sitting on the extreme side wing.,Low Brightness / Glare,0.3818,Positive,0.61
+REV_0607,Bengaluru,Cinepolis,3D,Middle Center,381,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.05
+REV_0608,Pune,Cinepolis,2D,Middle Center,278,5,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.8
+REV_0609,Mumbai,Cinepolis,3D,Middle Center,400,3,"Value for money 2D show, will definitely visit again.",Pricing / Misc,0.6249,Positive,0.75
+REV_0610,Hyderabad,Cinepolis,IMAX 3D,Back Row,605,5,Mind-blowing IMAX 3D visuals and crystal clear Dolby sound!,No Issue,0.4389,Positive,0.83
+REV_0611,Hyderabad,Cinepolis,IMAX 3D,Middle Center,536,5,Middle center seat gave the best immersive 3D experience ever.,No Issue,0.6369,Positive,0.93
+REV_0612,Mumbai,INOX,3D,Back Row,418,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,0.96
+REV_0613,Bengaluru,INOX,2D,Side Wing,229,5,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,2.18
+REV_0614,Hyderabad,INOX,2D,Middle Center,251,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.59
+REV_0615,Pune,Cinepolis,2D,Middle Center,266,5,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.88
+REV_0616,Delhi NCR,Cinepolis,2D,Front Row,203,2,"Good audio, average comfort due to front row seating.",Seat Comfort,0.6597,Positive,0.99
+REV_0617,Mumbai,PVR,IMAX 3D,Middle Center,572,5,Mind-blowing IMAX 3D visuals and crystal clear Dolby sound!,No Issue,0.4389,Positive,0.87
+REV_0618,Hyderabad,INOX,IMAX 3D,Back Row,595,5,"Best theater experience in town, zero blur and amazing depth.",No Issue,0.8402,Positive,0.84
+REV_0619,Pune,Cinepolis,IMAX 3D,Side Wing,524,3,"Decent sound, but side seats are not worth the high 3D ticket price.",Low Brightness / Glare,-0.2498,Negative,0.57
+REV_0620,Bengaluru,Cinepolis,3D,Back Row,416,5,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.2
+REV_0621,Pune,PVR,3D,Middle Center,374,3,"Good overall experience, snacks were a bit overpriced though.",Pricing / Misc,0.4404,Positive,0.8
+REV_0622,Hyderabad,PVR,3D,Recliner,693,5,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,0.72
+REV_0623,Hyderabad,Cinepolis,2D,Side Wing,240,3,"Value for money 2D show, will definitely visit again.",Pricing / Misc,0.6249,Positive,1.25
+REV_0624,Pune,Cinepolis,3D,Back Row,411,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,0.97
+REV_0625,Pune,PVR,3D,Back Row,431,5,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.16
+REV_0626,Pune,Cinepolis,3D,Middle Center,383,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.04
+REV_0627,Pune,PVR,2D,Middle Center,233,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.72
+REV_0628,Pune,Cinepolis,IMAX 3D,Middle Center,539,5,Middle center seat gave the best immersive 3D experience ever.,No Issue,0.6369,Positive,0.93
+REV_0629,Delhi NCR,Cinepolis,2D,Middle Center,258,3,"Smooth booking, clean hall, and great audio-visual quality.",Pricing / Misc,0.7783,Positive,1.16
+REV_0630,Mumbai,Cinepolis,2D,Back Row,292,5,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.71
+REV_0631,Bengaluru,Cinepolis,2D,Middle Center,258,5,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.94
+REV_0632,Hyderabad,PVR,2D,Middle Center,262,5,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.91
+REV_0633,Hyderabad,Cinepolis,3D,Side Wing,325,2,3D glasses had annoying glare from the side exit lights.,Low Brightness / Glare,-0.4019,Negative,0.62
+REV_0634,Delhi NCR,Cinepolis,3D,Middle Center,361,3,"Value for money 2D show, will definitely visit again.",Pricing / Misc,0.6249,Positive,0.83
+REV_0635,Delhi NCR,PVR,3D,Front Row,331,2,"Too close to the screen, 3D effect was straining my eyes badly.",Viewing Angle & Eye Strain,-0.6597,Negative,0.6
+REV_0636,Pune,PVR,2D,Recliner,432,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,0.93
+REV_0637,Delhi NCR,Cinepolis,2D,Front Row,184,2,"Good audio, average comfort due to front row seating.",Seat Comfort,0.6597,Positive,1.09
+REV_0638,Bengaluru,PVR,IMAX 3D,Recliner,1000,5,Mind-blowing IMAX 3D visuals and crystal clear Dolby sound!,No Issue,0.4389,Positive,0.5
+REV_0639,Delhi NCR,INOX,2D,Back Row,266,5,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.88
+REV_0640,Hyderabad,INOX,3D,Middle Center,384,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.04
+REV_0641,Hyderabad,INOX,3D,Front Row,289,2,"Too close to the screen, 3D effect was straining my eyes badly.",Viewing Angle & Eye Strain,-0.6597,Negative,0.69
+REV_0642,Delhi NCR,PVR,2D,Back Row,266,3,"Value for money 2D show, will definitely visit again.",Pricing / Misc,0.6249,Positive,1.13
+REV_0643,Pune,PVR,3D,Middle Center,406,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,0.99
+REV_0644,Bengaluru,PVR,2D,Middle Center,249,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.61
+REV_0645,Pune,INOX,3D,Middle Center,394,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.02
+REV_0646,Mumbai,PVR,IMAX 3D,Side Wing,504,3,"Decent sound, but side seats are not worth the high 3D ticket price.",Low Brightness / Glare,-0.2498,Negative,0.6
+REV_0647,Mumbai,INOX,3D,Front Row,296,1,Terrible neck pain from front row and 3D glasses felt blurry.,Viewing Angle & Eye Strain,-0.7783,Negative,0.34
+REV_0648,Bengaluru,Cinepolis,2D,Back Row,281,5,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.78
+REV_0649,Mumbai,PVR,3D,Middle Center,364,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.1
+REV_0650,Pune,PVR,2D,Side Wing,233,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.72
+REV_0651,Mumbai,Cinepolis,2D,Side Wing,207,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.93
+REV_0652,Hyderabad,PVR,3D,Recliner,698,5,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,0.72
+REV_0653,Bengaluru,PVR,3D,Middle Center,392,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.02
+REV_0654,Mumbai,Cinepolis,3D,Front Row,320,1,"Worst seat for a 3D movie, screen looked dark and distorted.",Viewing Angle & Eye Strain,-0.7783,Negative,0.31
+REV_0655,Pune,Cinepolis,IMAX 3D,Middle Center,579,5,Worth every rupee! Recliner comfort with crisp 3D projection.,No Issue,0.5707,Positive,0.86
+REV_0656,Mumbai,INOX,3D,Side Wing,331,2,Screen brightness drops when sitting on the extreme side wing.,Low Brightness / Glare,0.3818,Positive,0.6
+REV_0657,Hyderabad,INOX,2D,Front Row,197,2,"Front row is uncomfortable for the neck, though picture was clear.",Seat Comfort,0.0,Neutral,1.02
+REV_0658,Pune,Cinepolis,IMAX 3D,Side Wing,522,3,Screen brightness drops when sitting on the extreme side wing.,Low Brightness / Glare,0.3818,Positive,0.57
+REV_0659,Hyderabad,Cinepolis,2D,Recliner,461,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,0.87
+REV_0660,Delhi NCR,Cinepolis,2D,Back Row,297,5,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.68
+REV_0661,Pune,INOX,2D,Back Row,299,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.34
+REV_0662,Hyderabad,PVR,3D,Front Row,303,1,Sound was great but front seat completely ruined the 3D viewing angle.,Viewing Angle & Eye Strain,-0.4659,Negative,0.33
+REV_0663,Mumbai,Cinepolis,3D,Middle Center,390,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.03
+REV_0664,Mumbai,INOX,3D,Back Row,443,3,"Good overall experience, snacks were a bit overpriced though.",Pricing / Misc,0.4404,Positive,0.68
+REV_0665,Hyderabad,PVR,3D,Front Row,319,2,Sound was great but front seat completely ruined the 3D viewing angle.,Viewing Angle & Eye Strain,-0.4659,Negative,0.63
+REV_0666,Hyderabad,Cinepolis,3D,Recliner,697,3,"Good overall experience, snacks were a bit overpriced though.",Pricing / Misc,0.4404,Positive,0.43
+REV_0667,Hyderabad,PVR,2D,Side Wing,221,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.81
+REV_0668,Delhi NCR,Cinepolis,2D,Recliner,435,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,0.92
+REV_0669,Delhi NCR,PVR,2D,Back Row,289,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.38
+REV_0670,Bengaluru,INOX,3D,Front Row,308,1,Terrible neck pain from front row and 3D glasses felt blurry.,Viewing Angle & Eye Strain,-0.7783,Negative,0.32
+REV_0671,Bengaluru,PVR,2D,Front Row,228,3,"Good audio, average comfort due to front row seating.",Seat Comfort,0.6597,Positive,1.32
+REV_0672,Pune,PVR,2D,Middle Center,260,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.54
+REV_0673,Delhi NCR,INOX,2D,Back Row,255,3,"Good overall experience, snacks were a bit overpriced though.",Pricing / Misc,0.4404,Positive,1.18
+REV_0674,Mumbai,Cinepolis,3D,Recliner,671,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,0.6
+REV_0675,Mumbai,Cinepolis,IMAX 3D,Front Row,458,1,"Too close to the screen, 3D effect was straining my eyes badly.",Viewing Angle & Eye Strain,-0.6597,Negative,0.22
+REV_0676,Hyderabad,PVR,2D,Back Row,290,5,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.72
+REV_0677,Delhi NCR,INOX,2D,Middle Center,259,3,Comfortable back row seats and sharp screen brightness.,Pricing / Misc,0.7096,Positive,1.16
+REV_0678,Delhi NCR,INOX,3D,Middle Center,383,5,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.31
+REV_0679,Hyderabad,PVR,3D,Side Wing,368,2,3D glasses had annoying glare from the side exit lights.,Low Brightness / Glare,-0.4019,Negative,0.54
+REV_0680,Delhi NCR,PVR,2D,Side Wing,228,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.75
+REV_0681,Hyderabad,PVR,IMAX 3D,Middle Center,566,5,Middle center seat gave the best immersive 3D experience ever.,No Issue,0.6369,Positive,0.88
+REV_0682,Mumbai,PVR,2D,Back Row,271,5,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.85
+REV_0683,Delhi NCR,PVR,2D,Back Row,267,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.5
+REV_0684,Mumbai,INOX,2D,Middle Center,266,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.5
+REV_0685,Hyderabad,Cinepolis,2D,Recliner,471,5,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.06
+REV_0686,Delhi NCR,INOX,3D,Middle Center,406,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,0.99
+REV_0687,Hyderabad,PVR,3D,Middle Center,406,3,Comfortable back row seats and sharp screen brightness.,Pricing / Misc,0.7096,Positive,0.74
+REV_0688,Mumbai,PVR,3D,Back Row,444,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,0.9
+REV_0689,Mumbai,Cinepolis,2D,Back Row,296,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.35
+REV_0690,Pune,PVR,2D,Side Wing,209,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.91
+REV_0691,Bengaluru,INOX,3D,Middle Center,368,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.09
+REV_0692,Bengaluru,Cinepolis,IMAX 3D,Back Row,594,5,Mind-blowing IMAX 3D visuals and crystal clear Dolby sound!,No Issue,0.4389,Positive,0.84
+REV_0693,Mumbai,Cinepolis,2D,Middle Center,259,5,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.93
+REV_0694,Bengaluru,Cinepolis,3D,Front Row,324,1,Sound was great but front seat completely ruined the 3D viewing angle.,Viewing Angle & Eye Strain,-0.4659,Negative,0.31
+REV_0695,Hyderabad,PVR,3D,Recliner,664,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,0.6
+REV_0696,Bengaluru,PVR,3D,Front Row,317,2,"Worst seat for a 3D movie, screen looked dark and distorted.",Viewing Angle & Eye Strain,-0.7783,Negative,0.63
+REV_0697,Pune,INOX,IMAX 3D,Middle Center,531,5,"Best theater experience in town, zero blur and amazing depth.",No Issue,0.8402,Positive,0.94
+REV_0698,Mumbai,PVR,IMAX 3D,Side Wing,481,3,Screen brightness drops when sitting on the extreme side wing.,Low Brightness / Glare,0.3818,Positive,0.62
+REV_0699,Mumbai,PVR,2D,Back Row,294,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.36
+REV_0700,Delhi NCR,INOX,3D,Back Row,448,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,0.89
+REV_0701,Bengaluru,INOX,IMAX 3D,Middle Center,555,4,"Best theater experience in town, zero blur and amazing depth.",No Issue,0.8402,Positive,0.72
+REV_0702,Pune,PVR,3D,Back Row,442,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,0.9
+REV_0703,Delhi NCR,Cinepolis,IMAX 3D,Recliner,975,5,Mind-blowing IMAX 3D visuals and crystal clear Dolby sound!,No Issue,0.4389,Positive,0.51
+REV_0704,Bengaluru,INOX,IMAX 3D,Front Row,444,1,Sound was great but front seat completely ruined the 3D viewing angle.,Viewing Angle & Eye Strain,-0.4659,Negative,0.23
+REV_0705,Pune,INOX,2D,Back Row,258,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.55
+REV_0706,Mumbai,PVR,2D,Middle Center,261,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.53
+REV_0707,Delhi NCR,Cinepolis,2D,Back Row,261,5,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.92
+REV_0708,Mumbai,PVR,3D,Recliner,708,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,0.56
+REV_0709,Delhi NCR,PVR,IMAX 3D,Middle Center,534,5,Worth every rupee! Recliner comfort with crisp 3D projection.,No Issue,0.5707,Positive,0.94
+REV_0710,Pune,Cinepolis,2D,Back Row,297,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.35
+REV_0711,Mumbai,INOX,2D,Front Row,181,2,"Front row is uncomfortable for the neck, though picture was clear.",Seat Comfort,0.0,Neutral,1.1
+REV_0712,Pune,PVR,3D,Back Row,446,5,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.12
+REV_0713,Bengaluru,INOX,2D,Back Row,265,3,"Good overall experience, snacks were a bit overpriced though.",Pricing / Misc,0.4404,Positive,1.13
+REV_0714,Pune,INOX,IMAX 3D,Back Row,628,5,Worth every rupee! Recliner comfort with crisp 3D projection.,No Issue,0.5707,Positive,0.8
+REV_0715,Hyderabad,Cinepolis,3D,Side Wing,330,3,"Side angle reduced the 3D depth significantly, disappointing.",Low Brightness / Glare,-0.4939,Negative,0.91
+REV_0716,Pune,Cinepolis,IMAX 3D,Middle Center,552,5,Mind-blowing IMAX 3D visuals and crystal clear Dolby sound!,No Issue,0.4389,Positive,0.91
+REV_0717,Bengaluru,INOX,3D,Back Row,412,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,0.97
+REV_0718,Delhi NCR,Cinepolis,2D,Back Row,304,5,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.64
+REV_0719,Delhi NCR,PVR,2D,Side Wing,245,3,Comfortable back row seats and sharp screen brightness.,Pricing / Misc,0.7096,Positive,1.22
+REV_0720,Hyderabad,INOX,2D,Middle Center,244,5,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,2.05
+REV_0721,Pune,INOX,3D,Middle Center,387,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.03
+REV_0722,Pune,Cinepolis,IMAX 3D,Middle Center,554,5,Mind-blowing IMAX 3D visuals and crystal clear Dolby sound!,No Issue,0.4389,Positive,0.9
+REV_0723,Pune,INOX,3D,Front Row,299,2,Terrible neck pain from front row and 3D glasses felt blurry.,Viewing Angle & Eye Strain,-0.7783,Negative,0.67
+REV_0724,Bengaluru,INOX,2D,Middle Center,239,3,"Value for money 2D show, will definitely visit again.",Pricing / Misc,0.6249,Positive,1.26
+REV_0725,Mumbai,Cinepolis,2D,Back Row,279,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.43
+REV_0726,Delhi NCR,PVR,IMAX 3D,Side Wing,480,3,"Side angle reduced the 3D depth significantly, disappointing.",Low Brightness / Glare,-0.4939,Negative,0.62
+REV_0727,Delhi NCR,INOX,3D,Middle Center,383,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.04
+REV_0728,Bengaluru,PVR,2D,Front Row,185,2,"Front row is uncomfortable for the neck, though picture was clear.",Seat Comfort,0.0,Neutral,1.08
+REV_0729,Hyderabad,INOX,3D,Recliner,699,5,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,0.72
+REV_0730,Bengaluru,PVR,3D,Back Row,403,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,0.99
+REV_0731,Pune,PVR,2D,Recliner,468,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,0.85
+REV_0732,Hyderabad,PVR,3D,Front Row,302,1,Sound was great but front seat completely ruined the 3D viewing angle.,Viewing Angle & Eye Strain,-0.4659,Negative,0.33
+REV_0733,Hyderabad,PVR,3D,Back Row,444,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,0.9
+REV_0734,Pune,Cinepolis,2D,Recliner,440,3,"Value for money 2D show, will definitely visit again.",Pricing / Misc,0.6249,Positive,0.68
+REV_0735,Mumbai,PVR,2D,Front Row,197,3,"Affordable ticket, okay for 2D, but still too close to screen.",Seat Comfort,0.1154,Positive,1.52
+REV_0736,Delhi NCR,INOX,IMAX 3D,Side Wing,484,4,"Side angle reduced the 3D depth significantly, disappointing.",Low Brightness / Glare,-0.4939,Negative,0.83
+REV_0737,Mumbai,INOX,2D,Recliner,447,5,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.12
+REV_0738,Delhi NCR,INOX,IMAX 3D,Front Row,470,3,Terrible neck pain from front row and 3D glasses felt blurry.,Viewing Angle & Eye Strain,-0.7783,Negative,0.64
+REV_0739,Delhi NCR,INOX,3D,Side Wing,337,3,3D glasses had annoying glare from the side exit lights.,Low Brightness / Glare,-0.4019,Negative,0.89
+REV_0740,Pune,Cinepolis,2D,Back Row,267,3,"Value for money 2D show, will definitely visit again.",Pricing / Misc,0.6249,Positive,1.12
+REV_0741,Bengaluru,PVR,3D,Middle Center,379,3,"Smooth booking, clean hall, and great audio-visual quality.",Pricing / Misc,0.7783,Positive,0.79
+REV_0742,Hyderabad,INOX,2D,Front Row,219,2,"Affordable ticket, okay for 2D, but still too close to screen.",Seat Comfort,0.1154,Positive,0.91
+REV_0743,Delhi NCR,INOX,2D,Middle Center,251,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.59
+REV_0744,Pune,PVR,2D,Back Row,274,3,Comfortable back row seats and sharp screen brightness.,Pricing / Misc,0.7096,Positive,1.09
+REV_0745,Pune,Cinepolis,IMAX 3D,Back Row,597,5,"Best theater experience in town, zero blur and amazing depth.",No Issue,0.8402,Positive,0.84
+REV_0746,Delhi NCR,PVR,3D,Back Row,423,3,Comfortable back row seats and sharp screen brightness.,Pricing / Misc,0.7096,Positive,0.71
+REV_0747,Delhi NCR,Cinepolis,2D,Side Wing,249,5,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,2.01
+REV_0748,Pune,PVR,2D,Middle Center,250,5,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,2.0
+REV_0749,Delhi NCR,INOX,IMAX 3D,Middle Center,553,4,Mind-blowing IMAX 3D visuals and crystal clear Dolby sound!,No Issue,0.4389,Positive,0.72
+REV_0750,Pune,PVR,IMAX 3D,Middle Center,567,4,Middle center seat gave the best immersive 3D experience ever.,No Issue,0.6369,Positive,0.71
+REV_0751,Pune,PVR,2D,Recliner,476,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,0.84
+REV_0752,Mumbai,INOX,IMAX 3D,Back Row,603,5,Mind-blowing IMAX 3D visuals and crystal clear Dolby sound!,No Issue,0.4389,Positive,0.83
+REV_0753,Hyderabad,Cinepolis,3D,Middle Center,391,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.02
+REV_0754,Delhi NCR,PVR,2D,Back Row,271,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.48
+REV_0755,Hyderabad,INOX,IMAX 3D,Middle Center,534,5,"Best theater experience in town, zero blur and amazing depth.",No Issue,0.8402,Positive,0.94
+REV_0756,Pune,INOX,3D,Middle Center,397,5,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.26
+REV_0757,Pune,Cinepolis,2D,Middle Center,274,3,"Value for money 2D show, will definitely visit again.",Pricing / Misc,0.6249,Positive,1.09
+REV_0758,Pune,PVR,2D,Middle Center,280,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.43
+REV_0759,Pune,Cinepolis,IMAX 3D,Middle Center,570,5,Mind-blowing IMAX 3D visuals and crystal clear Dolby sound!,No Issue,0.4389,Positive,0.88
+REV_0760,Bengaluru,PVR,3D,Middle Center,402,3,Comfortable back row seats and sharp screen brightness.,Pricing / Misc,0.7096,Positive,0.75
+REV_0761,Mumbai,Cinepolis,2D,Middle Center,269,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.49
+REV_0762,Pune,Cinepolis,2D,Front Row,223,2,"Good audio, average comfort due to front row seating.",Seat Comfort,0.6597,Positive,0.9
+REV_0763,Hyderabad,INOX,IMAX 3D,Side Wing,525,3,3D glasses had annoying glare from the side exit lights.,Low Brightness / Glare,-0.4019,Negative,0.57
+REV_0764,Bengaluru,PVR,2D,Middle Center,236,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.69
+REV_0765,Mumbai,Cinepolis,2D,Middle Center,277,3,"Good overall experience, snacks were a bit overpriced though.",Pricing / Misc,0.4404,Positive,1.08
+REV_0766,Hyderabad,INOX,2D,Side Wing,230,3,"Value for money 2D show, will definitely visit again.",Pricing / Misc,0.6249,Positive,1.3
+REV_0767,Pune,Cinepolis,2D,Side Wing,237,5,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,2.11
+REV_0768,Delhi NCR,PVR,3D,Middle Center,390,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.03
+REV_0769,Delhi NCR,INOX,IMAX 3D,Middle Center,535,4,Mind-blowing IMAX 3D visuals and crystal clear Dolby sound!,No Issue,0.4389,Positive,0.75
+REV_0770,Mumbai,INOX,3D,Front Row,303,1,"Worst seat for a 3D movie, screen looked dark and distorted.",Viewing Angle & Eye Strain,-0.7783,Negative,0.33
+REV_0771,Hyderabad,PVR,3D,Back Row,431,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,0.93
+REV_0772,Delhi NCR,INOX,3D,Recliner,670,3,"Value for money 2D show, will definitely visit again.",Pricing / Misc,0.6249,Positive,0.45
+REV_0773,Hyderabad,INOX,2D,Middle Center,234,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.71
+REV_0774,Bengaluru,Cinepolis,2D,Recliner,437,5,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.14
+REV_0775,Delhi NCR,Cinepolis,3D,Side Wing,328,3,Screen brightness drops when sitting on the extreme side wing.,Low Brightness / Glare,0.3818,Positive,0.91
+REV_0776,Mumbai,Cinepolis,IMAX 3D,Back Row,596,4,Middle center seat gave the best immersive 3D experience ever.,No Issue,0.6369,Positive,0.67
+REV_0777,Delhi NCR,Cinepolis,3D,Front Row,311,1,Sound was great but front seat completely ruined the 3D viewing angle.,Viewing Angle & Eye Strain,-0.4659,Negative,0.32
+REV_0778,Mumbai,INOX,2D,Middle Center,270,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.48
+REV_0779,Mumbai,Cinepolis,2D,Middle Center,272,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.47
+REV_0780,Hyderabad,PVR,2D,Front Row,227,2,"Good audio, average comfort due to front row seating.",Seat Comfort,0.6597,Positive,0.88
+REV_0781,Mumbai,INOX,3D,Front Row,321,1,Sound was great but front seat completely ruined the 3D viewing angle.,Viewing Angle & Eye Strain,-0.4659,Negative,0.31
+REV_0782,Hyderabad,PVR,2D,Recliner,475,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,0.84
+REV_0783,Mumbai,INOX,3D,Middle Center,408,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,0.98
+REV_0784,Pune,PVR,2D,Middle Center,264,5,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.89
+REV_0785,Delhi NCR,INOX,3D,Back Row,410,5,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.22
+REV_0786,Bengaluru,INOX,2D,Recliner,472,3,"Value for money 2D show, will definitely visit again.",Pricing / Misc,0.6249,Positive,0.64
+REV_0787,Pune,Cinepolis,3D,Front Row,304,1,Sound was great but front seat completely ruined the 3D viewing angle.,Viewing Angle & Eye Strain,-0.4659,Negative,0.33
+REV_0788,Pune,INOX,2D,Side Wing,242,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.65
+REV_0789,Delhi NCR,INOX,3D,Front Row,313,1,"Too close to the screen, 3D effect was straining my eyes badly.",Viewing Angle & Eye Strain,-0.6597,Negative,0.32
+REV_0790,Delhi NCR,Cinepolis,3D,Side Wing,359,3,"Side angle reduced the 3D depth significantly, disappointing.",Low Brightness / Glare,-0.4939,Negative,0.84
+REV_0791,Mumbai,INOX,3D,Back Row,405,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,0.99
+REV_0792,Delhi NCR,PVR,2D,Middle Center,241,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.66
+REV_0793,Mumbai,Cinepolis,2D,Back Row,279,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.43
+REV_0794,Pune,PVR,3D,Back Row,434,5,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.15
+REV_0795,Hyderabad,PVR,IMAX 3D,Middle Center,561,5,Middle center seat gave the best immersive 3D experience ever.,No Issue,0.6369,Positive,0.89
+REV_0796,Pune,PVR,3D,Middle Center,391,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.02
+REV_0797,Mumbai,PVR,3D,Middle Center,380,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.05
+REV_0798,Pune,PVR,2D,Middle Center,252,3,"Smooth booking, clean hall, and great audio-visual quality.",Pricing / Misc,0.7783,Positive,1.19
+REV_0799,Hyderabad,PVR,IMAX 3D,Side Wing,487,2,3D glasses had annoying glare from the side exit lights.,Low Brightness / Glare,-0.4019,Negative,0.41
+REV_0800,Pune,Cinepolis,2D,Middle Center,271,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.48
+REV_0801,Hyderabad,Cinepolis,2D,Front Row,211,2,"Affordable ticket, okay for 2D, but still too close to screen.",Seat Comfort,0.1154,Positive,0.95
+REV_0802,Hyderabad,INOX,2D,Middle Center,240,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.67
+REV_0803,Pune,PVR,2D,Side Wing,255,5,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.96
+REV_0804,Delhi NCR,PVR,3D,Middle Center,377,3,"Good overall experience, snacks were a bit overpriced though.",Pricing / Misc,0.4404,Positive,0.8
+REV_0805,Pune,INOX,3D,Front Row,294,2,Sound was great but front seat completely ruined the 3D viewing angle.,Viewing Angle & Eye Strain,-0.4659,Negative,0.68
+REV_0806,Pune,Cinepolis,IMAX 3D,Middle Center,579,4,"Best theater experience in town, zero blur and amazing depth.",No Issue,0.8402,Positive,0.69
+REV_0807,Pune,Cinepolis,2D,Middle Center,237,3,"Smooth booking, clean hall, and great audio-visual quality.",Pricing / Misc,0.7783,Positive,1.27
+REV_0808,Delhi NCR,Cinepolis,2D,Back Row,278,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.44
+REV_0809,Hyderabad,Cinepolis,2D,Recliner,443,3,"Value for money 2D show, will definitely visit again.",Pricing / Misc,0.6249,Positive,0.68
+REV_0810,Bengaluru,Cinepolis,IMAX 3D,Side Wing,516,4,Screen brightness drops when sitting on the extreme side wing.,Low Brightness / Glare,0.3818,Positive,0.78
+REV_0811,Delhi NCR,PVR,3D,Back Row,426,5,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.17
+REV_0812,Delhi NCR,PVR,2D,Recliner,458,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,0.87
+REV_0813,Mumbai,PVR,2D,Side Wing,252,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.59
+REV_0814,Pune,Cinepolis,2D,Middle Center,257,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.56
+REV_0815,Pune,PVR,3D,Back Row,448,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,0.89
+REV_0816,Mumbai,PVR,2D,Side Wing,241,3,Comfortable back row seats and sharp screen brightness.,Pricing / Misc,0.7096,Positive,1.24
+REV_0817,Pune,INOX,2D,Side Wing,243,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.65
+REV_0818,Delhi NCR,Cinepolis,IMAX 3D,Middle Center,548,5,Worth every rupee! Recliner comfort with crisp 3D projection.,No Issue,0.5707,Positive,0.91
+REV_0819,Pune,INOX,3D,Front Row,316,1,Terrible neck pain from front row and 3D glasses felt blurry.,Viewing Angle & Eye Strain,-0.7783,Negative,0.32
+REV_0820,Mumbai,INOX,3D,Middle Center,363,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.1
+REV_0821,Mumbai,Cinepolis,IMAX 3D,Back Row,593,5,Middle center seat gave the best immersive 3D experience ever.,No Issue,0.6369,Positive,0.84
+REV_0822,Mumbai,Cinepolis,3D,Middle Center,380,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.05
+REV_0823,Hyderabad,INOX,2D,Front Row,189,2,"Good audio, average comfort due to front row seating.",Seat Comfort,0.6597,Positive,1.06
+REV_0824,Delhi NCR,Cinepolis,3D,Side Wing,348,4,3D glasses had annoying glare from the side exit lights.,Low Brightness / Glare,-0.4019,Negative,1.15
+REV_0825,Hyderabad,PVR,IMAX 3D,Back Row,625,5,Mind-blowing IMAX 3D visuals and crystal clear Dolby sound!,No Issue,0.4389,Positive,0.8
+REV_0826,Hyderabad,Cinepolis,IMAX 3D,Front Row,467,2,"Worst seat for a 3D movie, screen looked dark and distorted.",Viewing Angle & Eye Strain,-0.7783,Negative,0.43
+REV_0827,Delhi NCR,INOX,2D,Back Row,286,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.4
+REV_0828,Pune,PVR,IMAX 3D,Recliner,1019,4,Mind-blowing IMAX 3D visuals and crystal clear Dolby sound!,No Issue,0.4389,Positive,0.39
+REV_0829,Hyderabad,Cinepolis,3D,Recliner,706,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,0.57
+REV_0830,Bengaluru,Cinepolis,IMAX 3D,Middle Center,555,5,Middle center seat gave the best immersive 3D experience ever.,No Issue,0.6369,Positive,0.9
+REV_0831,Hyderabad,PVR,2D,Side Wing,236,5,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,2.12
+REV_0832,Delhi NCR,INOX,2D,Middle Center,251,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.59
+REV_0833,Pune,INOX,3D,Back Row,448,5,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.12
+REV_0834,Bengaluru,PVR,2D,Back Row,261,5,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.92
+REV_0835,Bengaluru,PVR,3D,Recliner,674,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,0.59
+REV_0836,Hyderabad,PVR,2D,Back Row,282,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.42
+REV_0837,Mumbai,Cinepolis,IMAX 3D,Back Row,604,4,Middle center seat gave the best immersive 3D experience ever.,No Issue,0.6369,Positive,0.66
+REV_0838,Delhi NCR,PVR,IMAX 3D,Middle Center,571,5,Worth every rupee! Recliner comfort with crisp 3D projection.,No Issue,0.5707,Positive,0.88
+REV_0839,Delhi NCR,PVR,3D,Recliner,687,3,"Good overall experience, snacks were a bit overpriced though.",Pricing / Misc,0.4404,Positive,0.44
+REV_0840,Bengaluru,INOX,3D,Middle Center,400,5,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.25
+REV_0841,Mumbai,INOX,3D,Front Row,325,1,Terrible neck pain from front row and 3D glasses felt blurry.,Viewing Angle & Eye Strain,-0.7783,Negative,0.31
+REV_0842,Bengaluru,PVR,2D,Back Row,268,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.49
+REV_0843,Bengaluru,PVR,2D,Recliner,467,3,"Good overall experience, snacks were a bit overpriced though.",Pricing / Misc,0.4404,Positive,0.64
+REV_0844,Pune,Cinepolis,IMAX 3D,Middle Center,558,5,Mind-blowing IMAX 3D visuals and crystal clear Dolby sound!,No Issue,0.4389,Positive,0.9
+REV_0845,Bengaluru,Cinepolis,2D,Front Row,201,3,"Front row is uncomfortable for the neck, though picture was clear.",Seat Comfort,0.0,Neutral,1.49
+REV_0846,Hyderabad,Cinepolis,IMAX 3D,Back Row,593,4,"Best theater experience in town, zero blur and amazing depth.",No Issue,0.8402,Positive,0.67
+REV_0847,Bengaluru,PVR,3D,Back Row,422,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,0.95
+REV_0848,Bengaluru,PVR,3D,Back Row,418,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,0.96
+REV_0849,Delhi NCR,PVR,2D,Middle Center,254,3,"Good overall experience, snacks were a bit overpriced though.",Pricing / Misc,0.4404,Positive,1.18
+REV_0850,Mumbai,PVR,2D,Middle Center,263,3,"Smooth booking, clean hall, and great audio-visual quality.",Pricing / Misc,0.7783,Positive,1.14
+REV_0851,Pune,Cinepolis,2D,Front Row,190,3,"Affordable ticket, okay for 2D, but still too close to screen.",Seat Comfort,0.1154,Positive,1.58
+REV_0852,Delhi NCR,Cinepolis,IMAX 3D,Front Row,433,3,"Too close to the screen, 3D effect was straining my eyes badly.",Viewing Angle & Eye Strain,-0.6597,Negative,0.69
+REV_0853,Hyderabad,Cinepolis,3D,Side Wing,365,2,3D glasses had annoying glare from the side exit lights.,Low Brightness / Glare,-0.4019,Negative,0.55
+REV_0854,Mumbai,PVR,3D,Back Row,404,5,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.24
+REV_0855,Bengaluru,Cinepolis,2D,Front Row,226,2,"Affordable ticket, okay for 2D, but still too close to screen.",Seat Comfort,0.1154,Positive,0.88
+REV_0856,Delhi NCR,INOX,2D,Side Wing,225,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.78
+REV_0857,Mumbai,INOX,IMAX 3D,Recliner,1011,5,Mind-blowing IMAX 3D visuals and crystal clear Dolby sound!,No Issue,0.4389,Positive,0.49
+REV_0858,Mumbai,Cinepolis,IMAX 3D,Side Wing,513,3,"Decent sound, but side seats are not worth the high 3D ticket price.",Low Brightness / Glare,-0.2498,Negative,0.58
+REV_0859,Bengaluru,Cinepolis,2D,Middle Center,249,5,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,2.01
+REV_0860,Pune,Cinepolis,3D,Middle Center,392,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.02
+REV_0861,Hyderabad,INOX,2D,Back Row,296,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.35
+REV_0862,Mumbai,INOX,2D,Middle Center,254,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.57
+REV_0863,Mumbai,INOX,2D,Middle Center,270,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.48
+REV_0864,Pune,PVR,3D,Back Row,421,5,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.19
+REV_0865,Mumbai,INOX,3D,Middle Center,396,3,"Value for money 2D show, will definitely visit again.",Pricing / Misc,0.6249,Positive,0.76
+REV_0866,Delhi NCR,Cinepolis,3D,Side Wing,365,3,Screen brightness drops when sitting on the extreme side wing.,Low Brightness / Glare,0.3818,Positive,0.82
+REV_0867,Hyderabad,PVR,2D,Front Row,181,3,"Good audio, average comfort due to front row seating.",Seat Comfort,0.6597,Positive,1.66
+REV_0868,Bengaluru,PVR,2D,Back Row,271,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.48
+REV_0869,Bengaluru,PVR,2D,Middle Center,280,3,"Value for money 2D show, will definitely visit again.",Pricing / Misc,0.6249,Positive,1.07
+REV_0870,Pune,INOX,2D,Back Row,295,3,"Value for money 2D show, will definitely visit again.",Pricing / Misc,0.6249,Positive,1.02
+REV_0871,Hyderabad,Cinepolis,IMAX 3D,Front Row,445,1,Terrible neck pain from front row and 3D glasses felt blurry.,Viewing Angle & Eye Strain,-0.7783,Negative,0.22
+REV_0872,Pune,Cinepolis,3D,Side Wing,361,2,Screen brightness drops when sitting on the extreme side wing.,Low Brightness / Glare,0.3818,Positive,0.55
+REV_0873,Delhi NCR,PVR,2D,Side Wing,224,5,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,2.23
+REV_0874,Pune,PVR,2D,Back Row,264,5,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.89
+REV_0875,Hyderabad,Cinepolis,2D,Recliner,470,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,0.85
+REV_0876,Delhi NCR,Cinepolis,IMAX 3D,Front Row,447,2,"Too close to the screen, 3D effect was straining my eyes badly.",Viewing Angle & Eye Strain,-0.6597,Negative,0.45
+REV_0877,Bengaluru,PVR,3D,Middle Center,365,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.1
+REV_0878,Bengaluru,INOX,3D,Front Row,323,1,Terrible neck pain from front row and 3D glasses felt blurry.,Viewing Angle & Eye Strain,-0.7783,Negative,0.31
+REV_0879,Delhi NCR,Cinepolis,3D,Middle Center,407,5,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.23
+REV_0880,Bengaluru,PVR,3D,Recliner,709,5,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,0.71
+REV_0881,Bengaluru,PVR,2D,Front Row,211,3,"Affordable ticket, okay for 2D, but still too close to screen.",Seat Comfort,0.1154,Positive,1.42
+REV_0882,Pune,Cinepolis,3D,Front Row,334,1,"Worst seat for a 3D movie, screen looked dark and distorted.",Viewing Angle & Eye Strain,-0.7783,Negative,0.3
+REV_0883,Mumbai,INOX,IMAX 3D,Middle Center,538,5,Worth every rupee! Recliner comfort with crisp 3D projection.,No Issue,0.5707,Positive,0.93
+REV_0884,Bengaluru,PVR,3D,Side Wing,343,2,3D glasses had annoying glare from the side exit lights.,Low Brightness / Glare,-0.4019,Negative,0.58
+REV_0885,Delhi NCR,Cinepolis,2D,Front Row,184,3,"Affordable ticket, okay for 2D, but still too close to screen.",Seat Comfort,0.1154,Positive,1.63
+REV_0886,Pune,Cinepolis,2D,Back Row,259,5,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.93
+REV_0887,Hyderabad,Cinepolis,2D,Middle Center,253,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.58
+REV_0888,Hyderabad,Cinepolis,IMAX 3D,Side Wing,485,3,"Decent sound, but side seats are not worth the high 3D ticket price.",Low Brightness / Glare,-0.2498,Negative,0.62
+REV_0889,Mumbai,INOX,3D,Side Wing,371,2,"Side angle reduced the 3D depth significantly, disappointing.",Low Brightness / Glare,-0.4939,Negative,0.54
+REV_0890,Pune,Cinepolis,3D,Back Row,444,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,0.9
+REV_0891,Mumbai,Cinepolis,3D,Middle Center,392,5,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.28
+REV_0892,Bengaluru,PVR,2D,Back Row,270,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.48
+REV_0893,Hyderabad,INOX,2D,Front Row,204,2,"Front row is uncomfortable for the neck, though picture was clear.",Seat Comfort,0.0,Neutral,0.98
+REV_0894,Mumbai,PVR,3D,Side Wing,357,3,3D glasses had annoying glare from the side exit lights.,Low Brightness / Glare,-0.4019,Negative,0.84
+REV_0895,Mumbai,INOX,2D,Middle Center,245,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.63
+REV_0896,Delhi NCR,INOX,2D,Front Row,184,2,"Good audio, average comfort due to front row seating.",Seat Comfort,0.6597,Positive,1.09
+REV_0897,Delhi NCR,PVR,3D,Middle Center,392,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.02
+REV_0898,Mumbai,PVR,3D,Front Row,317,1,Terrible neck pain from front row and 3D glasses felt blurry.,Viewing Angle & Eye Strain,-0.7783,Negative,0.32
+REV_0899,Hyderabad,PVR,IMAX 3D,Middle Center,559,5,Worth every rupee! Recliner comfort with crisp 3D projection.,No Issue,0.5707,Positive,0.89
+REV_0900,Delhi NCR,INOX,2D,Back Row,260,5,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.92
+REV_0901,Bengaluru,INOX,3D,Recliner,676,3,Comfortable back row seats and sharp screen brightness.,Pricing / Misc,0.7096,Positive,0.44
+REV_0902,Pune,INOX,2D,Back Row,302,5,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.66
+REV_0903,Hyderabad,INOX,2D,Side Wing,242,3,"Value for money 2D show, will definitely visit again.",Pricing / Misc,0.6249,Positive,1.24
+REV_0904,Mumbai,Cinepolis,2D,Back Row,289,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.38
+REV_0905,Mumbai,PVR,2D,Middle Center,256,3,"Smooth booking, clean hall, and great audio-visual quality.",Pricing / Misc,0.7783,Positive,1.17
+REV_0906,Mumbai,Cinepolis,2D,Middle Center,252,5,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.98
+REV_0907,Delhi NCR,PVR,IMAX 3D,Front Row,468,3,Sound was great but front seat completely ruined the 3D viewing angle.,Viewing Angle & Eye Strain,-0.4659,Negative,0.64
+REV_0908,Delhi NCR,PVR,3D,Back Row,411,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,0.97
+REV_0909,Hyderabad,INOX,2D,Side Wing,208,3,"Good overall experience, snacks were a bit overpriced though.",Pricing / Misc,0.4404,Positive,1.44
+REV_0910,Delhi NCR,PVR,2D,Side Wing,207,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.93
+REV_0911,Pune,INOX,3D,Middle Center,404,3,Comfortable back row seats and sharp screen brightness.,Pricing / Misc,0.7096,Positive,0.74
+REV_0912,Hyderabad,Cinepolis,IMAX 3D,Recliner,975,5,Mind-blowing IMAX 3D visuals and crystal clear Dolby sound!,No Issue,0.4389,Positive,0.51
+REV_0913,Pune,PVR,IMAX 3D,Middle Center,570,5,"Best theater experience in town, zero blur and amazing depth.",No Issue,0.8402,Positive,0.88
+REV_0914,Bengaluru,Cinepolis,2D,Middle Center,266,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.5
+REV_0915,Hyderabad,Cinepolis,2D,Front Row,188,3,"Front row is uncomfortable for the neck, though picture was clear.",Seat Comfort,0.0,Neutral,1.6
+REV_0916,Delhi NCR,INOX,3D,Middle Center,380,3,"Value for money 2D show, will definitely visit again.",Pricing / Misc,0.6249,Positive,0.79
+REV_0917,Delhi NCR,INOX,IMAX 3D,Middle Center,558,5,Worth every rupee! Recliner comfort with crisp 3D projection.,No Issue,0.5707,Positive,0.9
+REV_0918,Mumbai,PVR,3D,Side Wing,334,2,Screen brightness drops when sitting on the extreme side wing.,Low Brightness / Glare,0.3818,Positive,0.6
+REV_0919,Pune,PVR,IMAX 3D,Side Wing,484,3,"Side angle reduced the 3D depth significantly, disappointing.",Low Brightness / Glare,-0.4939,Negative,0.62
+REV_0920,Mumbai,INOX,IMAX 3D,Back Row,614,4,Worth every rupee! Recliner comfort with crisp 3D projection.,No Issue,0.5707,Positive,0.65
+REV_0921,Hyderabad,PVR,2D,Front Row,214,3,"Affordable ticket, okay for 2D, but still too close to screen.",Seat Comfort,0.1154,Positive,1.4
+REV_0922,Mumbai,INOX,2D,Front Row,199,3,"Affordable ticket, okay for 2D, but still too close to screen.",Seat Comfort,0.1154,Positive,1.51
+REV_0923,Delhi NCR,PVR,3D,Side Wing,327,3,Screen brightness drops when sitting on the extreme side wing.,Low Brightness / Glare,0.3818,Positive,0.92
+REV_0924,Delhi NCR,Cinepolis,3D,Front Row,328,1,Terrible neck pain from front row and 3D glasses felt blurry.,Viewing Angle & Eye Strain,-0.7783,Negative,0.3
+REV_0925,Mumbai,INOX,IMAX 3D,Middle Center,539,5,Mind-blowing IMAX 3D visuals and crystal clear Dolby sound!,No Issue,0.4389,Positive,0.93
+REV_0926,Mumbai,INOX,2D,Front Row,205,2,"Good audio, average comfort due to front row seating.",Seat Comfort,0.6597,Positive,0.98
+REV_0927,Bengaluru,Cinepolis,2D,Side Wing,224,3,Comfortable back row seats and sharp screen brightness.,Pricing / Misc,0.7096,Positive,1.34
+REV_0928,Mumbai,PVR,IMAX 3D,Recliner,995,5,"Best theater experience in town, zero blur and amazing depth.",No Issue,0.8402,Positive,0.5
+REV_0929,Pune,Cinepolis,IMAX 3D,Side Wing,510,4,Screen brightness drops when sitting on the extreme side wing.,Low Brightness / Glare,0.3818,Positive,0.78
+REV_0930,Bengaluru,INOX,2D,Recliner,436,5,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.15
+REV_0931,Bengaluru,PVR,3D,Recliner,667,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,0.6
+REV_0932,Mumbai,PVR,2D,Middle Center,255,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.57
+REV_0933,Bengaluru,Cinepolis,2D,Middle Center,267,5,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.87
+REV_0934,Bengaluru,PVR,2D,Back Row,259,5,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.93
+REV_0935,Hyderabad,PVR,IMAX 3D,Recliner,975,5,Worth every rupee! Recliner comfort with crisp 3D projection.,No Issue,0.5707,Positive,0.51
+REV_0936,Bengaluru,PVR,IMAX 3D,Back Row,614,4,Mind-blowing IMAX 3D visuals and crystal clear Dolby sound!,No Issue,0.4389,Positive,0.65
+REV_0937,Mumbai,Cinepolis,3D,Back Row,425,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,0.94
+REV_0938,Hyderabad,PVR,3D,Middle Center,384,3,"Value for money 2D show, will definitely visit again.",Pricing / Misc,0.6249,Positive,0.78
+REV_0939,Mumbai,INOX,3D,Back Row,411,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,0.97
+REV_0940,Delhi NCR,INOX,2D,Front Row,208,2,"Front row is uncomfortable for the neck, though picture was clear.",Seat Comfort,0.0,Neutral,0.96
+REV_0941,Bengaluru,Cinepolis,IMAX 3D,Side Wing,514,3,Screen brightness drops when sitting on the extreme side wing.,Low Brightness / Glare,0.3818,Positive,0.58
+REV_0942,Delhi NCR,INOX,2D,Side Wing,231,5,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,2.16
+REV_0943,Bengaluru,PVR,3D,Front Row,301,1,Sound was great but front seat completely ruined the 3D viewing angle.,Viewing Angle & Eye Strain,-0.4659,Negative,0.33
+REV_0944,Mumbai,INOX,2D,Middle Center,242,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.65
+REV_0945,Pune,PVR,2D,Side Wing,229,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.75
+REV_0946,Hyderabad,Cinepolis,IMAX 3D,Recliner,1020,4,"Best theater experience in town, zero blur and amazing depth.",No Issue,0.8402,Positive,0.39
+REV_0947,Delhi NCR,Cinepolis,3D,Middle Center,392,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.02
+REV_0948,Hyderabad,INOX,3D,Recliner,675,5,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,0.74
+REV_0949,Delhi NCR,Cinepolis,3D,Middle Center,374,5,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.34
+REV_0950,Delhi NCR,PVR,2D,Middle Center,260,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.54
+REV_0951,Pune,PVR,3D,Side Wing,332,2,"Side angle reduced the 3D depth significantly, disappointing.",Low Brightness / Glare,-0.4939,Negative,0.6
+REV_0952,Mumbai,Cinepolis,IMAX 3D,Front Row,435,2,"Worst seat for a 3D movie, screen looked dark and distorted.",Viewing Angle & Eye Strain,-0.7783,Negative,0.46
+REV_0953,Pune,Cinepolis,2D,Front Row,183,2,"Front row is uncomfortable for the neck, though picture was clear.",Seat Comfort,0.0,Neutral,1.09
+REV_0954,Pune,INOX,2D,Back Row,277,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.44
+REV_0955,Mumbai,PVR,IMAX 3D,Middle Center,567,5,Worth every rupee! Recliner comfort with crisp 3D projection.,No Issue,0.5707,Positive,0.88
+REV_0956,Delhi NCR,Cinepolis,3D,Middle Center,361,5,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.39
+REV_0957,Pune,Cinepolis,2D,Middle Center,239,5,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,2.09
+REV_0958,Hyderabad,Cinepolis,IMAX 3D,Back Row,604,5,Middle center seat gave the best immersive 3D experience ever.,No Issue,0.6369,Positive,0.83
+REV_0959,Hyderabad,PVR,3D,Middle Center,365,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.1
+REV_0960,Mumbai,Cinepolis,2D,Middle Center,244,3,"Smooth booking, clean hall, and great audio-visual quality.",Pricing / Misc,0.7783,Positive,1.23
+REV_0961,Pune,INOX,2D,Back Row,255,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.57
+REV_0962,Pune,PVR,2D,Front Row,188,3,"Affordable ticket, okay for 2D, but still too close to screen.",Seat Comfort,0.1154,Positive,1.6
+REV_0963,Mumbai,INOX,3D,Middle Center,363,5,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.38
+REV_0964,Mumbai,Cinepolis,IMAX 3D,Side Wing,520,3,Screen brightness drops when sitting on the extreme side wing.,Low Brightness / Glare,0.3818,Positive,0.58
+REV_0965,Bengaluru,Cinepolis,3D,Middle Center,383,3,"Smooth booking, clean hall, and great audio-visual quality.",Pricing / Misc,0.7783,Positive,0.78
+REV_0966,Delhi NCR,Cinepolis,IMAX 3D,Middle Center,572,5,"Best theater experience in town, zero blur and amazing depth.",No Issue,0.8402,Positive,0.87
+REV_0967,Pune,PVR,2D,Front Row,201,2,"Affordable ticket, okay for 2D, but still too close to screen.",Seat Comfort,0.1154,Positive,1.0
+REV_0968,Delhi NCR,PVR,3D,Front Row,294,1,Sound was great but front seat completely ruined the 3D viewing angle.,Viewing Angle & Eye Strain,-0.4659,Negative,0.34
+REV_0969,Hyderabad,Cinepolis,3D,Front Row,304,3,"Too close to the screen, 3D effect was straining my eyes badly.",Viewing Angle & Eye Strain,-0.6597,Negative,0.99
+REV_0970,Pune,Cinepolis,2D,Side Wing,244,4,Comfortable back row seats and sharp screen brightness.,No Issue,0.7096,Positive,1.64
+REV_0971,Mumbai,Cinepolis,2D,Front Row,217,3,"Front row is uncomfortable for the neck, though picture was clear.",Seat Comfort,0.0,Neutral,1.38
+REV_0972,Hyderabad,INOX,IMAX 3D,Side Wing,521,3,"Decent sound, but side seats are not worth the high 3D ticket price.",Low Brightness / Glare,-0.2498,Negative,0.58
+REV_0973,Mumbai,PVR,3D,Back Row,444,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,0.9
+REV_0974,Pune,INOX,2D,Side Wing,254,5,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.97
+REV_0975,Mumbai,Cinepolis,IMAX 3D,Side Wing,495,2,Screen brightness drops when sitting on the extreme side wing.,Low Brightness / Glare,0.3818,Positive,0.4
+REV_0976,Pune,PVR,IMAX 3D,Back Row,616,5,Middle center seat gave the best immersive 3D experience ever.,No Issue,0.6369,Positive,0.81
+REV_0977,Delhi NCR,Cinepolis,3D,Middle Center,364,4,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.1
+REV_0978,Delhi NCR,INOX,3D,Front Row,294,2,Terrible neck pain from front row and 3D glasses felt blurry.,Viewing Angle & Eye Strain,-0.7783,Negative,0.68
+REV_0979,Delhi NCR,INOX,3D,Side Wing,322,3,"Decent sound, but side seats are not worth the high 3D ticket price.",Low Brightness / Glare,-0.2498,Negative,0.93
+REV_0980,Mumbai,PVR,3D,Recliner,708,3,"Smooth booking, clean hall, and great audio-visual quality.",Pricing / Misc,0.7783,Positive,0.42
+REV_0981,Delhi NCR,INOX,2D,Middle Center,280,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.43
+REV_0982,Bengaluru,PVR,3D,Back Row,422,3,"Value for money 2D show, will definitely visit again.",Pricing / Misc,0.6249,Positive,0.71
+REV_0983,Hyderabad,PVR,3D,Middle Center,386,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,1.04
+REV_0984,Hyderabad,INOX,IMAX 3D,Back Row,619,5,"Best theater experience in town, zero blur and amazing depth.",No Issue,0.8402,Positive,0.81
+REV_0985,Bengaluru,INOX,3D,Middle Center,410,5,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,1.22
+REV_0986,Mumbai,INOX,3D,Back Row,402,5,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,1.24
+REV_0987,Delhi NCR,PVR,2D,Back Row,275,3,Comfortable back row seats and sharp screen brightness.,Pricing / Misc,0.7096,Positive,1.09
+REV_0988,Bengaluru,PVR,2D,Side Wing,226,5,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,2.21
+REV_0989,Hyderabad,PVR,IMAX 3D,Back Row,631,5,Mind-blowing IMAX 3D visuals and crystal clear Dolby sound!,No Issue,0.4389,Positive,0.79
+REV_0990,Pune,PVR,3D,Recliner,685,4,"Value for money 2D show, will definitely visit again.",No Issue,0.6249,Positive,0.58
+REV_0991,Bengaluru,INOX,2D,Side Wing,246,5,"Good overall experience, snacks were a bit overpriced though.",No Issue,0.4404,Positive,2.03
+REV_0992,Pune,INOX,3D,Middle Center,370,3,"Smooth booking, clean hall, and great audio-visual quality.",Pricing / Misc,0.7783,Positive,0.81
+REV_0993,Bengaluru,INOX,IMAX 3D,Front Row,433,2,"Too close to the screen, 3D effect was straining my eyes badly.",Viewing Angle & Eye Strain,-0.6597,Negative,0.46
+REV_0994,Hyderabad,Cinepolis,IMAX 3D,Middle Center,565,4,Worth every rupee! Recliner comfort with crisp 3D projection.,No Issue,0.5707,Positive,0.71
+REV_0995,Delhi NCR,INOX,3D,Back Row,413,4,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,0.97
+REV_0996,Bengaluru,INOX,IMAX 3D,Front Row,456,2,Sound was great but front seat completely ruined the 3D viewing angle.,Viewing Angle & Eye Strain,-0.4659,Negative,0.44
+REV_0997,Mumbai,PVR,3D,Back Row,421,3,"Smooth booking, clean hall, and great audio-visual quality.",Pricing / Misc,0.7783,Positive,0.71
+REV_0998,Hyderabad,PVR,IMAX 3D,Middle Center,548,5,"Best theater experience in town, zero blur and amazing depth.",No Issue,0.8402,Positive,0.91
+REV_0999,Mumbai,PVR,2D,Back Row,256,3,"Good overall experience, snacks were a bit overpriced though.",Pricing / Misc,0.4404,Positive,1.17
+REV_1000,Mumbai,Cinepolis,2D,Side Wing,223,5,"Smooth booking, clean hall, and great audio-visual quality.",No Issue,0.7783,Positive,2.24
